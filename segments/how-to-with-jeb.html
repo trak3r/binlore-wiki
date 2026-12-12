@@ -1,0 +1,678 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr"><head><title>How To with Jeb · Barely Informed News</title><meta charset="utf-8"/><link rel="preconnect" href="https://fonts.googleapis.com"/><link rel="preconnect" href="https://fonts.gstatic.com"/><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Oswald:wght@500;600;700&amp;family=Inter:ital,wght@0,400;0,600;1,400;1,600&amp;family=IBM Plex Mono:wght@400;600&amp;display=swap"/><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Oswald:wght@400;600&amp;text=BIN%20Lore&amp;display=swap"/><link rel="preconnect" href="https://cdnjs.cloudflare.com" crossorigin="anonymous"/><meta name="viewport" content="width=device-width, initial-scale=1.0"/><meta name="og:site_name" content="BIN Lore"/><meta property="og:title" content="How To with Jeb · Barely Informed News"/><meta property="og:type" content="website"/><meta name="twitter:card" content="summary_large_image"/><meta name="twitter:title" content="How To with Jeb · Barely Informed News"/><meta name="twitter:description" content="Rogue instructional segment hosted by Jeb Nogget on Barely Informed News."/><meta property="og:description" content="Rogue instructional segment hosted by Jeb Nogget on Barely Informed News."/><meta property="og:image:alt" content="Rogue instructional segment hosted by Jeb Nogget on Barely Informed News."/><meta property="og:image" content="https://bin.binlore.wiki/og/how-to-with-jeb-92102c6f.jpg"/><meta property="og:image:url" content="https://bin.binlore.wiki/og/how-to-with-jeb-92102c6f.jpg"/><meta name="twitter:image" content="https://bin.binlore.wiki/og/how-to-with-jeb-92102c6f.jpg"/><meta property="og:image:type" content="image/jpeg"/><link rel="canonical" href="https://bin.binlore.wiki/segments/how-to-with-jeb"/><meta property="twitter:domain" content="bin.binlore.wiki"/><meta property="og:url" content="https://bin.binlore.wiki/segments/how-to-with-jeb"/><meta property="twitter:url" content="https://bin.binlore.wiki/segments/how-to-with-jeb"/><link rel="icon" href="../static/icon.png"/><meta name="description" content="Rogue instructional segment hosted by Jeb Nogget on Barely Informed News."/><meta name="generator" content="Quartz"/><link href="../index.css" rel="stylesheet" type="text/css" data-persist="true"/><style>.expand-button {
+  position: absolute;
+  display: flex;
+  float: right;
+  padding: 0.4rem;
+  margin: 0.3rem;
+  right: 0;
+  color: var(--gray);
+  border-color: var(--dark);
+  background-color: var(--light);
+  border: 1px solid;
+  border-radius: 5px;
+  opacity: 0;
+  transition: 0.2s;
+}
+.expand-button > svg {
+  fill: var(--light);
+  filter: contrast(0.3);
+}
+.expand-button:hover {
+  cursor: pointer;
+  border-color: var(--secondary);
+}
+.expand-button:focus {
+  outline: 0;
+}
+
+pre:hover > .expand-button {
+  opacity: 1;
+  transition: 0.2s;
+}
+
+#mermaid-container {
+  position: fixed;
+  contain: layout;
+  z-index: 999;
+  left: 0;
+  top: 0;
+  width: 100vw;
+  height: 100vh;
+  overflow: hidden;
+  display: none;
+  backdrop-filter: blur(4px);
+  background: rgba(0, 0, 0, 0.5);
+}
+#mermaid-container.active {
+  display: inline-block;
+}
+#mermaid-container > #mermaid-space {
+  border: 1px solid var(--lightgray);
+  background-color: var(--light);
+  border-radius: 5px;
+  position: fixed;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  height: 80vh;
+  width: 80vw;
+  overflow: hidden;
+}
+#mermaid-container > #mermaid-space > .mermaid-content {
+  position: relative;
+  transform-origin: 0 0;
+  transition: transform 0.1s ease;
+  overflow: visible;
+  min-height: 200px;
+  min-width: 200px;
+}
+#mermaid-container > #mermaid-space > .mermaid-content pre {
+  margin: 0;
+  border: none;
+}
+#mermaid-container > #mermaid-space > .mermaid-content svg {
+  max-width: none;
+  height: auto;
+}
+#mermaid-container > #mermaid-space > .mermaid-controls {
+  position: absolute;
+  bottom: 20px;
+  right: 20px;
+  display: flex;
+  gap: 8px;
+  padding: 8px;
+  background: var(--light);
+  border: 1px solid var(--lightgray);
+  border-radius: 6px;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+  z-index: 2;
+}
+#mermaid-container > #mermaid-space > .mermaid-controls .mermaid-control-button {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 32px;
+  height: 32px;
+  padding: 0;
+  border: 1px solid var(--lightgray);
+  background: var(--light);
+  color: var(--dark);
+  border-radius: 4px;
+  cursor: pointer;
+  font-size: 16px;
+  font-family: var(--bodyFont);
+  transition: all 0.2s ease;
+}
+#mermaid-container > #mermaid-space > .mermaid-controls .mermaid-control-button:hover {
+  background: var(--lightgray);
+}
+#mermaid-container > #mermaid-space > .mermaid-controls .mermaid-control-button:active {
+  transform: translateY(1px);
+}
+#mermaid-container > #mermaid-space > .mermaid-controls .mermaid-control-button:nth-child(2) {
+  width: auto;
+  padding: 0 12px;
+  font-size: 14px;
+}
+/*# sourceMappingURL=data:application/json;charset=utf-8;base64,eyJ2ZXJzaW9uIjozLCJzb3VyY2VzIjpbIm1lcm1haWQuaW5saW5lLnNjc3MiXSwibmFtZXMiOltdLCJtYXBwaW5ncyI6IkFBQUE7RUFDRTtFQUNBO0VBQ0E7RUFDQTtFQUNBO0VBQ0E7RUFDQTtFQUNBO0VBQ0E7RUFDQTtFQUNBO0VBQ0E7RUFDQTs7QUFFQTtFQUNFO0VBQ0E7O0FBR0Y7RUFDRTtFQUNBOztBQUdGO0VBQ0U7OztBQUtGO0VBQ0U7RUFDQTs7O0FBSUo7RUFDRTtFQUNBO0VBQ0E7RUFDQTtFQUNBO0VBQ0E7RUFDQTtFQUNBO0VBQ0E7RUFDQTtFQUNBOztBQUVBO0VBQ0U7O0FBR0Y7RUFDRTtFQUNBO0VBQ0E7RUFDQTtFQUNBO0VBQ0E7RUFDQTtFQUNBO0VBQ0E7RUFDQTs7QUFFQTtFQUNFO0VBQ0E7RUFDQTtFQUNBO0VBQ0E7RUFDQTs7QUFFQTtFQUNFO0VBQ0E7O0FBR0Y7RUFDRTtFQUNBOztBQUlKO0VBQ0U7RUFDQTtFQUNBO0VBQ0E7RUFDQTtFQUNBO0VBQ0E7RUFDQTtFQUNBO0VBQ0E7RUFDQTs7QUFFQTtFQUNFO0VBQ0E7RUFDQTtFQUNBO0VBQ0E7RUFDQTtFQUNBO0VBQ0E7RUFDQTtFQUNBO0VBQ0E7RUFDQTtFQUNBO0VBQ0E7O0FBRUE7RUFDRTs7QUFHRjtFQUNFOztBQUlGO0VBQ0U7RUFDQTtFQUNBIiwic291cmNlc0NvbnRlbnQiOlsiLmV4cGFuZC1idXR0b24ge1xuICBwb3NpdGlvbjogYWJzb2x1dGU7XG4gIGRpc3BsYXk6IGZsZXg7XG4gIGZsb2F0OiByaWdodDtcbiAgcGFkZGluZzogMC40cmVtO1xuICBtYXJnaW46IDAuM3JlbTtcbiAgcmlnaHQ6IDA7IC8vIE5PVEU6IHJpZ2h0IHdpbGwgYmUgc2V0IGluIG1lcm1haWQuaW5saW5lLnRzXG4gIGNvbG9yOiB2YXIoLS1ncmF5KTtcbiAgYm9yZGVyLWNvbG9yOiB2YXIoLS1kYXJrKTtcbiAgYmFja2dyb3VuZC1jb2xvcjogdmFyKC0tbGlnaHQpO1xuICBib3JkZXI6IDFweCBzb2xpZDtcbiAgYm9yZGVyLXJhZGl1czogNXB4O1xuICBvcGFjaXR5OiAwO1xuICB0cmFuc2l0aW9uOiAwLjJzO1xuXG4gICYgPiBzdmcge1xuICAgIGZpbGw6IHZhcigtLWxpZ2h0KTtcbiAgICBmaWx0ZXI6IGNvbnRyYXN0KDAuMyk7XG4gIH1cblxuICAmOmhvdmVyIHtcbiAgICBjdXJzb3I6IHBvaW50ZXI7XG4gICAgYm9yZGVyLWNvbG9yOiB2YXIoLS1zZWNvbmRhcnkpO1xuICB9XG5cbiAgJjpmb2N1cyB7XG4gICAgb3V0bGluZTogMDtcbiAgfVxufVxuXG5wcmUge1xuICAmOmhvdmVyID4gLmV4cGFuZC1idXR0b24ge1xuICAgIG9wYWNpdHk6IDE7XG4gICAgdHJhbnNpdGlvbjogMC4ycztcbiAgfVxufVxuXG4jbWVybWFpZC1jb250YWluZXIge1xuICBwb3NpdGlvbjogZml4ZWQ7XG4gIGNvbnRhaW46IGxheW91dDtcbiAgei1pbmRleDogOTk5O1xuICBsZWZ0OiAwO1xuICB0b3A6IDA7XG4gIHdpZHRoOiAxMDB2dztcbiAgaGVpZ2h0OiAxMDB2aDtcbiAgb3ZlcmZsb3c6IGhpZGRlbjtcbiAgZGlzcGxheTogbm9uZTtcbiAgYmFja2Ryb3AtZmlsdGVyOiBibHVyKDRweCk7XG4gIGJhY2tncm91bmQ6IHJnYmEoMCwgMCwgMCwgMC41KTtcblxuICAmLmFjdGl2ZSB7XG4gICAgZGlzcGxheTogaW5saW5lLWJsb2NrO1xuICB9XG5cbiAgJiA+ICNtZXJtYWlkLXNwYWNlIHtcbiAgICBib3JkZXI6IDFweCBzb2xpZCB2YXIoLS1saWdodGdyYXkpO1xuICAgIGJhY2tncm91bmQtY29sb3I6IHZhcigtLWxpZ2h0KTtcbiAgICBib3JkZXItcmFkaXVzOiA1cHg7XG4gICAgcG9zaXRpb246IGZpeGVkO1xuICAgIHRvcDogNTAlO1xuICAgIGxlZnQ6IDUwJTtcbiAgICB0cmFuc2Zvcm06IHRyYW5zbGF0ZSgtNTAlLCAtNTAlKTtcbiAgICBoZWlnaHQ6IDgwdmg7XG4gICAgd2lkdGg6IDgwdnc7XG4gICAgb3ZlcmZsb3c6IGhpZGRlbjtcblxuICAgICYgPiAubWVybWFpZC1jb250ZW50IHtcbiAgICAgIHBvc2l0aW9uOiByZWxhdGl2ZTtcbiAgICAgIHRyYW5zZm9ybS1vcmlnaW46IDAgMDtcbiAgICAgIHRyYW5zaXRpb246IHRyYW5zZm9ybSAwLjFzIGVhc2U7XG4gICAgICBvdmVyZmxvdzogdmlzaWJsZTtcbiAgICAgIG1pbi1oZWlnaHQ6IDIwMHB4O1xuICAgICAgbWluLXdpZHRoOiAyMDBweDtcblxuICAgICAgcHJlIHtcbiAgICAgICAgbWFyZ2luOiAwO1xuICAgICAgICBib3JkZXI6IG5vbmU7XG4gICAgICB9XG5cbiAgICAgIHN2ZyB7XG4gICAgICAgIG1heC13aWR0aDogbm9uZTtcbiAgICAgICAgaGVpZ2h0OiBhdXRvO1xuICAgICAgfVxuICAgIH1cblxuICAgICYgPiAubWVybWFpZC1jb250cm9scyB7XG4gICAgICBwb3NpdGlvbjogYWJzb2x1dGU7XG4gICAgICBib3R0b206IDIwcHg7XG4gICAgICByaWdodDogMjBweDtcbiAgICAgIGRpc3BsYXk6IGZsZXg7XG4gICAgICBnYXA6IDhweDtcbiAgICAgIHBhZGRpbmc6IDhweDtcbiAgICAgIGJhY2tncm91bmQ6IHZhcigtLWxpZ2h0KTtcbiAgICAgIGJvcmRlcjogMXB4IHNvbGlkIHZhcigtLWxpZ2h0Z3JheSk7XG4gICAgICBib3JkZXItcmFkaXVzOiA2cHg7XG4gICAgICBib3gtc2hhZG93OiAwIDJweCA0cHggcmdiYSgwLCAwLCAwLCAwLjEpO1xuICAgICAgei1pbmRleDogMjtcblxuICAgICAgLm1lcm1haWQtY29udHJvbC1idXR0b24ge1xuICAgICAgICBkaXNwbGF5OiBmbGV4O1xuICAgICAgICBhbGlnbi1pdGVtczogY2VudGVyO1xuICAgICAgICBqdXN0aWZ5LWNvbnRlbnQ6IGNlbnRlcjtcbiAgICAgICAgd2lkdGg6IDMycHg7XG4gICAgICAgIGhlaWdodDogMzJweDtcbiAgICAgICAgcGFkZGluZzogMDtcbiAgICAgICAgYm9yZGVyOiAxcHggc29saWQgdmFyKC0tbGlnaHRncmF5KTtcbiAgICAgICAgYmFja2dyb3VuZDogdmFyKC0tbGlnaHQpO1xuICAgICAgICBjb2xvcjogdmFyKC0tZGFyayk7XG4gICAgICAgIGJvcmRlci1yYWRpdXM6IDRweDtcbiAgICAgICAgY3Vyc29yOiBwb2ludGVyO1xuICAgICAgICBmb250LXNpemU6IDE2cHg7XG4gICAgICAgIGZvbnQtZmFtaWx5OiB2YXIoLS1ib2R5Rm9udCk7XG4gICAgICAgIHRyYW5zaXRpb246IGFsbCAwLjJzIGVhc2U7XG5cbiAgICAgICAgJjpob3ZlciB7XG4gICAgICAgICAgYmFja2dyb3VuZDogdmFyKC0tbGlnaHRncmF5KTtcbiAgICAgICAgfVxuXG4gICAgICAgICY6YWN0aXZlIHtcbiAgICAgICAgICB0cmFuc2Zvcm06IHRyYW5zbGF0ZVkoMXB4KTtcbiAgICAgICAgfVxuXG4gICAgICAgIC8vIFN0eWxlIHRoZSByZXNldCBidXR0b24gZGlmZmVyZW50bHlcbiAgICAgICAgJjpudGgtY2hpbGQoMikge1xuICAgICAgICAgIHdpZHRoOiBhdXRvO1xuICAgICAgICAgIHBhZGRpbmc6IDAgMTJweDtcbiAgICAgICAgICBmb250LXNpemU6IDE0cHg7XG4gICAgICAgIH1cbiAgICAgIH1cbiAgICB9XG4gIH1cbn1cbiJdfQ== */</style><script src="../prescript.js" type="application/javascript" data-persist="true"></script><script type="application/javascript" data-persist="true">const fetchData = fetch("../static/contentIndex.json").then(data => data.json())</script><link rel="alternate" type="application/rss+xml" title="RSS Feed" href="https://bin.binlore.wiki/index.xml"/><script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"WebPage","name":"How To with Jeb","description":"Rogue instructional segment hosted by Jeb Nogget on Barely Informed News.","url":"https://bin.binlore.wiki/segments/how-to-with-jeb"},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://bin.binlore.wiki/"},{"@type":"ListItem","position":2,"name":"Broadcast Segments","item":"https://bin.binlore.wiki/segments"},{"@type":"ListItem","position":3,"name":"How To with Jeb","item":"https://bin.binlore.wiki/segments/how-to-with-jeb"}]}]}</script><meta name="google-site-verification" content="kgtPVjWF_09dbjT2eH-IE1tJewoqh1T81IdasJwIHTw"/></head><body data-slug="segments/how-to-with-jeb"><div id="quartz-root" class="page"><div id="quartz-body"><div class="left sidebar"><h2 class="page-title"><a href=".."><span class="title-brand"><span class="title-badge">BIN</span><span class="title-text">Lore</span></span></a></h2><div class="spacer mobile-only"></div><div class="flex-component" style="flex-direction: row; flex-wrap: nowrap; gap: 1rem;"><div style="flex-grow: 1; flex-shrink: 1; flex-basis: auto; order: 0; align-self: center; justify-self: center;"><div class="search"><button class="search-button"><svg role="img" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 19.9 19.7"><title>Search</title><g class="search-path" fill="none"><path stroke-linecap="square" d="M18.5 18.3l-5.4-5.4"></path><circle cx="8" cy="8" r="7"></circle></g></svg><p>Search</p></button><div class="search-container"><div class="search-space"><input autocomplete="off" class="search-bar" name="search" type="text" aria-label="Search for something" placeholder="Search for something"/><div class="search-layout" data-preview="true"></div></div></div></div></div><div style="flex-grow: 0; flex-shrink: 1; flex-basis: auto; order: 0; align-self: center; justify-self: center;"><button class="darkmode"><svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" version="1.1" class="dayIcon" x="0px" y="0px" viewBox="0 0 35 35" style="enable-background:new 0 0 35 35" xml:space="preserve" aria-label="Dark mode"><title>Dark mode</title><path d="M6,17.5C6,16.672,5.328,16,4.5,16h-3C0.672,16,0,16.672,0,17.5    S0.672,19,1.5,19h3C5.328,19,6,18.328,6,17.5z M7.5,26c-0.414,0-0.789,0.168-1.061,0.439l-2,2C4.168,28.711,4,29.086,4,29.5    C4,30.328,4.671,31,5.5,31c0.414,0,0.789-0.168,1.06-0.44l2-2C8.832,28.289,9,27.914,9,27.5C9,26.672,8.329,26,7.5,26z M17.5,6    C18.329,6,19,5.328,19,4.5v-3C19,0.672,18.329,0,17.5,0S16,0.672,16,1.5v3C16,5.328,16.671,6,17.5,6z M27.5,9    c0.414,0,0.789-0.168,1.06-0.439l2-2C30.832,6.289,31,5.914,31,5.5C31,4.672,30.329,4,29.5,4c-0.414,0-0.789,0.168-1.061,0.44    l-2,2C26.168,6.711,26,7.086,26,7.5C26,8.328,26.671,9,27.5,9z M6.439,8.561C6.711,8.832,7.086,9,7.5,9C8.328,9,9,8.328,9,7.5    c0-0.414-0.168-0.789-0.439-1.061l-2-2C6.289,4.168,5.914,4,5.5,4C4.672,4,4,4.672,4,5.5c0,0.414,0.168,0.789,0.439,1.06    L6.439,8.561z M33.5,16h-3c-0.828,0-1.5,0.672-1.5,1.5s0.672,1.5,1.5,1.5h3c0.828,0,1.5-0.672,1.5-1.5S34.328,16,33.5,16z     M28.561,26.439C28.289,26.168,27.914,26,27.5,26c-0.828,0-1.5,0.672-1.5,1.5c0,0.414,0.168,0.789,0.439,1.06l2,2    C28.711,30.832,29.086,31,29.5,31c0.828,0,1.5-0.672,1.5-1.5c0-0.414-0.168-0.789-0.439-1.061L28.561,26.439z M17.5,29    c-0.829,0-1.5,0.672-1.5,1.5v3c0,0.828,0.671,1.5,1.5,1.5s1.5-0.672,1.5-1.5v-3C19,29.672,18.329,29,17.5,29z M17.5,7    C11.71,7,7,11.71,7,17.5S11.71,28,17.5,28S28,23.29,28,17.5S23.29,7,17.5,7z M17.5,25c-4.136,0-7.5-3.364-7.5-7.5    c0-4.136,3.364-7.5,7.5-7.5c4.136,0,7.5,3.364,7.5,7.5C25,21.636,21.636,25,17.5,25z"></path></svg><svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" version="1.1" class="nightIcon" x="0px" y="0px" viewBox="0 0 100 100" style="enable-background:new 0 0 100 100" xml:space="preserve" aria-label="Light mode"><title>Light mode</title><path d="M96.76,66.458c-0.853-0.852-2.15-1.064-3.23-0.534c-6.063,2.991-12.858,4.571-19.655,4.571  C62.022,70.495,50.88,65.88,42.5,57.5C29.043,44.043,25.658,23.536,34.076,6.47c0.532-1.08,0.318-2.379-0.534-3.23  c-0.851-0.852-2.15-1.064-3.23-0.534c-4.918,2.427-9.375,5.619-13.246,9.491c-9.447,9.447-14.65,22.008-14.65,35.369  c0,13.36,5.203,25.921,14.65,35.368s22.008,14.65,35.368,14.65c13.361,0,25.921-5.203,35.369-14.65  c3.872-3.871,7.064-8.328,9.491-13.246C97.826,68.608,97.611,67.309,96.76,66.458z"></path></svg></button></div></div><div class="explorer" data-behavior="link" data-collapsed="collapsed" data-savestate="true" data-data-fns="{&quot;order&quot;:[&quot;filter&quot;,&quot;map&quot;,&quot;sort&quot;],&quot;sortFn&quot;:&quot;(a,b)=>{if(!a.isFolder&amp;&amp;!b.isFolder||a.isFolder&amp;&amp;b.isFolder){let isEpisodeA=!!(a.slug&amp;&amp;a.slug.startsWith(\&quot;episodes/\&quot;)),isEpisodeB=!!(b.slug&amp;&amp;b.slug.startsWith(\&quot;episodes/\&quot;));if(isEpisodeA&amp;&amp;isEpisodeB){let dateRegex=/\\b\\d{4}-\\d{2}-\\d{2}\\b/,dateA=\&quot;\&quot;;a.data&amp;&amp;a.data.date&amp;&amp;(dateA=typeof a.data.date==\&quot;string\&quot;?a.data.date:a.data.date.toISOString?.()??String(a.data.date));let matchA=a.slug&amp;&amp;a.slug.match(dateRegex)||a.displayName&amp;&amp;a.displayName.match(dateRegex)||a.data?.filePath&amp;&amp;a.data.filePath.match(dateRegex);matchA&amp;&amp;(dateA=matchA[0]);let dateB=\&quot;\&quot;;b.data&amp;&amp;b.data.date&amp;&amp;(dateB=typeof b.data.date==\&quot;string\&quot;?b.data.date:b.data.date.toISOString?.()??String(b.data.date));let matchB=b.slug&amp;&amp;b.slug.match(dateRegex)||b.displayName&amp;&amp;b.displayName.match(dateRegex)||b.data?.filePath&amp;&amp;b.data.filePath.match(dateRegex);if(matchB&amp;&amp;(dateB=matchB[0]),dateA&amp;&amp;dateB&amp;&amp;dateA!==dateB)return dateB.localeCompare(dateA)}return a.displayName.localeCompare(b.displayName,void 0,{numeric:!0,sensitivity:\&quot;base\&quot;})}return!a.isFolder&amp;&amp;b.isFolder?1:-1}&quot;,&quot;filterFn&quot;:&quot;node=>![\&quot;tags\&quot;,\&quot;bin-lore-wiki\&quot;].includes(node.slugSegment)&quot;,&quot;mapFn&quot;:&quot;node=>node&quot;}"><button type="button" class="explorer-toggle mobile-explorer hide-until-loaded" data-mobile="true" aria-controls="explorer-538"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide-menu"><line x1="4" x2="20" y1="12" y2="12"></line><line x1="4" x2="20" y1="6" y2="6"></line><line x1="4" x2="20" y1="18" y2="18"></line></svg></button><button type="button" class="title-button explorer-toggle desktop-explorer" data-mobile="false" aria-expanded="true"><h2>Explorer</h2><svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="5 8 14 8" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="fold"><polyline points="6 9 12 15 18 9"></polyline></svg></button><div id="explorer-538" class="explorer-content" aria-expanded="false" role="group"><ul class="explorer-ul overflow" id="list-4"><li class="overflow-end"></li></ul></div><template id="template-file"><li><a href="#"></a></li></template><template id="template-folder"><li><div class="folder-container"><svg xmlns="http://www.w3.org/2000/svg" width="12" height="12" viewBox="5 8 14 8" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="folder-icon"><polyline points="6 9 12 15 18 9"></polyline></svg><div><button class="folder-button"><span class="folder-title"></span></button></div></div><div class="folder-outer"><ul class="content"></ul></div></li></template></div><div class="recent-notes desktop-only"><h3>Recent changes</h3><ul class="recent-ul"><li class="recent-li"><div class="section"><div class="desc"><h3><a href="../characters/crum" class="internal">Crum (Leonard Crum)</a></h3></div><p class="meta"><time datetime="2026-12-10T17:02:30.000Z">Dec 10, 2026</time></p></div></li><li class="recent-li"><div class="section"><div class="desc"><h3><a href="../characters/baby" class="internal">Baby</a></h3></div><p class="meta"><time datetime="2026-12-10T15:20:28.000Z">Dec 10, 2026</time></p></div></li><li class="recent-li"><div class="section"><div class="desc"><h3><a href="../characters/clementine-verne" class="internal">Clementine Verne</a></h3></div><p class="meta"><time datetime="2026-12-09T17:43:22.000Z">Dec 09, 2026</time></p></div></li><li class="recent-li"><div class="section"><div class="desc"><h3><a href="../characters/crag" class="internal">Crag</a></h3></div><p class="meta"><time datetime="2026-12-09T17:43:22.000Z">Dec 09, 2026</time></p></div></li><li class="recent-li"><div class="section"><div class="desc"><h3><a href="../characters/jeff-ripple" class="internal">Jeff Ripple</a></h3></div><p class="meta"><time datetime="2026-12-09T17:43:22.000Z">Dec 09, 2026</time></p></div></li><li class="recent-li"><div class="section"><div class="desc"><h3><a href="../storylines/al-manchester" class="internal">Al Manchester</a></h3></div><p class="meta"><time datetime="2026-12-09T17:43:22.000Z">Dec 09, 2026</time></p></div></li><li class="recent-li"><div class="section"><div class="desc"><h3><a href="../storylines/beyblade-tournament" class="internal">Beyblade Tournament</a></h3></div><p class="meta"><time datetime="2026-12-09T17:43:22.000Z">Dec 09, 2026</time></p></div></li><li class="recent-li"><div class="section"><div class="desc"><h3><a href="../storylines/crum-dick-punch" class="internal">Crum Dick Punch</a></h3></div><p class="meta"><time datetime="2026-12-09T17:43:22.000Z">Dec 09, 2026</time></p></div></li></ul></div></div><div class="center"><div class="page-header"><div class="popover-hint"><nav class="breadcrumb-container" aria-label="breadcrumbs"><div class="breadcrumb-element"><a href="../">Home</a><p> ❯ </p></div><div class="breadcrumb-element"><a href="../segments/">Broadcast Segments</a><p> ❯ </p></div><div class="breadcrumb-element"><a href>How To with Jeb</a></div></nav><p class="article-title">How To with Jeb</p><ul class="tags"><li><a href="../tags/instructional" class="internal tag-link">instructional</a></li><li><a href="../tags/lore" class="internal tag-link">lore</a></li></ul></div></div><article class="popover-hint"><h1 id="how-to-with-jeb">How To with Jeb<a role="anchor" aria-hidden="true" tabindex="-1" data-no-popover="true" href="#how-to-with-jeb" class="internal"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a></h1>
+<p><img src="https://github.com/trak3r/binlore-wiki/releases/download/media-assets/how-to-with-jeb.jpg" alt="How To with Jeb on Barely Informed News"/></p>
+<p><strong>How To with Jeb</strong> is a rogue instructional broadcast segment on <em>Barely Informed News</em>, hosted by <a href=".././characters/jeb" class="internal alias" data-slug="characters/jeb">Jeb Nogget</a> alongside his deceased father, whose spirit is trapped within a wooden board.</p>
+<h2 id="format--overview">Format &amp; Overview<a role="anchor" aria-hidden="true" tabindex="-1" data-no-popover="true" href="#format--overview" class="internal"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a></h2>
+<p>Broadcasting without warning from an unkempt woodworking shop, <em>How To with Jeb</em> masquerades as an earnest, educational instructional show designed to teach viewers practical life skills. In reality, the broadcast serves as an uncomfortable psychological battleground between Jeb and his co-hosting father—a literal piece of wood possessed by the elder Nogget’s restless, critical soul.</p>
+<p>Despite broadcasting from a workshop, Jeb admits he possesses no raw logs, working entirely with pre-cut wood while cryptically citing an unspecified <em>“mechanism”</em> that grants him innate woodworking mastery. Rather than standard crafting, the segment frequently derails into external tutorial videos spanning self-defense, martial escapes, and suggestive nightclub dancing.</p>
+<h2 id="the-cohost--family-lore">The Cohost &amp; Family Lore<a role="anchor" aria-hidden="true" tabindex="-1" data-no-popover="true" href="#the-cohost--family-lore" class="internal"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a></h2>
+<p>The defining dynamic of <em>How To with Jeb</em> is the fraught, supernatural tension between Jeb and his co-host:</p>
+<ul>
+<li><strong>The Wooden Board (<a href=".././characters/jebs-dad" class="internal alias" data-slug="characters/jebs-dad">Jeb’s Dad</a>):</strong> Jeb’s father is deceased, but his consciousness actively animates and speaks from a wooden board kept in the shop (<em>“My dad knows the wood because he’s dead and he’s in it”</em>). The board is vocal, cantankerous, and deeply dismissive of Jeb, calling him <em>“a mean boy, not a man.”</em></li>
+<li><strong>The Patricide Implication:</strong> Dark subtext permeates their interactions. Dialogue heavily implies that Jeb killed his father and bound his soul into the lumber, though the act has never been officially confirmed on air. The father frequently rebukes Jeb for being <em>“sinister,”</em> while Jeb deflects by reminding him that as wood, he needs to <em>“get over it.”</em></li>
+<li><strong>The Father’s Work Ethic:</strong> The board dad defends his parenting by asserting he never mistreated Jeb aside from <em>“not being around,”</em> boasting that he only worked about four hours in his entire life because the family <em>“mostly coasted off the inheritance I got from my father.”</em></li>
+<li><strong>Sibling Rivalry with Jet Nogget:</strong> The father openly despises Jeb while celebrating Jeb’s brother, <strong>Jet Nogget</strong>. According to both Jeb and the board, Jet was the family’s golden boy—a child prodigy who made millions developing “smart apps” by age 12 and relentlessly bragged about his fortune. Jeb harbors deep resentment toward Jet’s celebrated status.</li>
+<li><strong>Jeb’s New Face:</strong> After an undisclosed absence, Jeb returned to the shop wearing a face that was <em>almost</em> his—close enough to pass a hurried glance, wrong enough that chat and the board immediately noticed. On air he blamed a forty-foot empty-well fall and emergency reconstruction with throat tissue, after world-class plastic-surgeon brother Jet proved “too busy” to help (<a href=".././episodes/2025-07-01" class="internal alias" data-slug="episodes/2025-07-01">2025-07-01</a>). Viewers and staff spun <strong>impostor</strong> and <strong>body-swap</strong> theories: that the original Jeb had been replaced, that someone else was wearing a near-miss face, or that the <em>“real Jeb skin suit”</em> had gone missing in the network crawlspaces (<a href=".././episodes/2026-08-14" class="internal alias" data-slug="episodes/2026-08-14">2026-08-14</a>). The board dad has never confirmed which theory he prefers; he only insists this Jeb still isn’t a man.</li>
+</ul>
+<h2 id="curriculum--topics">Curriculum &amp; Topics<a role="anchor" aria-hidden="true" tabindex="-1" data-no-popover="true" href="#curriculum--topics" class="internal"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a></h2>
+<ol>
+<li><strong>Wood Splitting &amp; Handling:</strong> Initial tutorials on axe safety, chopping blocks, and preserving blades. Jeb quickly brushes past practical demonstration, noting all his timber is pre-cut.</li>
+<li><strong>Practical Self-Defense:</strong> Reviewing college-level martial arts tutorials taught by instructor Daryl Morris, covering escapes from chokes, clothing grabs, headlocks, and bear hugs. Jeb pays particular attention to groin defense (<em>“protect groin, be like a turtle”</em>), noting the skills may be necessary if he ever has to physically fight his wooden father.</li>
+<li><strong>Club “Dirty Dancing” Etiquette:</strong> Instructional breakdowns on nightclub dancing, leading Jeb to attempt suggestive pelvic choreography directly on camera.</li>
+</ol>
+<h2 id="known-occurrences">Known Occurrences<a role="anchor" aria-hidden="true" tabindex="-1" data-no-popover="true" href="#known-occurrences" class="internal"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a></h2>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<div class="table-container"><table><thead><tr><th>Episode</th><th>Timestamp</th><th>Notes</th></tr></thead><tbody><tr><td><a href="../episodes/2024-01-13" class="internal alias" data-slug="episodes/2024-01-13">2024-01-13</a></td><td>1:34:03</td><td>Trent at the Movies: Film Friday Trailer Roundup: Trent (with parole officer Chet) reviews trailers for Money Plane (Edge, Brendan Fraser), Halo Season 2 (Master Chief close-ups), Alexander: The Making of a God, and The Walking Dead: The Ones Who Live (Rick &amp; Michonne, Borat-adjacent line).</td></tr><tr><td><a href="../episodes/2024-05-23" class="internal alias" data-slug="episodes/2024-05-23">2024-05-23</a></td><td>40:01</td><td>How To Slow Down Time Perception: Jeb Nogget debuts his instructional desk, guiding chat through a YouTube clock-staring exercise that subjectively dilates five minutes into ten while revealing his wife Jebra has died and his father haunts a wooden board.</td></tr><tr><td><a href="../episodes/2024-05-30" class="internal alias" data-slug="episodes/2024-05-30">2024-05-30</a></td><td>35:51</td><td>Boiled Eggs, Chocolate-Toothpaste Sandwiches &amp; Whiskey Protocol: Jeb Nogget demonstrates egg-blowing technique, watches a Hindi/English cooking video featuring mint toothpaste as green paste, and attempts to drink whiskey ‘like a sir’ with guidance from his wood-trapped father.</td></tr><tr><td><a href="../episodes/2024-05-31" class="internal alias" data-slug="episodes/2024-05-31">2024-05-31</a></td><td>1:09:50</td><td>Jeb Inducted into Brotherhood of the Racks via Prison Energy Drink: Jeb prepares Gypsy Rose’s ‘racks’ recipe with substitutions (popsicle, Emergen-C, extra coffee); Kendall assists with bottle opener and Jolly Rancher crushing; macarena tutorial attempted; 1950s tuna rare bit and underwear-sniffing side hustle videos reviewed; Jeb kitchen stream sub goal set at 24.</td></tr><tr><td><a href="../episodes/2024-06-13" class="internal alias" data-slug="episodes/2024-06-13">2024-06-13</a></td><td>27:46</td><td>How To with Jeb: Tuna Rarebit, Onion Sandwiches &amp; Electrolyte Drink: Jeb Nogget broadcasts from his woodshop with his father’s spirit trapped in a board; technical glitches trap Jeb between dimensions; Hype Train possesses Jeb during a sub alert; recipes reviewed for tuna rarebit, Jack Popper’s onion sandwiches, and a homemade electrolyte drink.</td></tr><tr><td><a href="../episodes/2024-06-18" class="internal alias" data-slug="episodes/2024-06-18">2024-06-18</a></td><td>1:22:21</td><td>Big Mac Taco, Latte Art, Paper Airplane &amp; High Notes: Jeb demonstrates a Big Mac taco recipe, latte art tutorial, a 60-second paper airplane (which Case fails to replicate), and vocal coaching for high notes; Jeb’s Dad’s board interjects; AI-generated ‘Jeff is the Wood’ song debuts.</td></tr><tr><td><a href="../episodes/2024-06-26" class="internal alias" data-slug="episodes/2024-06-26">2024-06-26</a></td><td>2:38:15</td><td>Facial Massage, Pimp Advice, Chapped Lips: Jeb and his board-trapped dad watch Expert Village facial massage, a ‘tone bone 145’ pimp tutorial (confidence, target ‘hoes with active minds,’ present as a package, wear imaginary $3k suits), and a lip-scrub demo with a toothbrush; Jeb practices on himself.</td></tr><tr><td><a href="../episodes/2024-07-09" class="internal alias" data-slug="episodes/2024-07-09">2024-07-09</a></td><td>2:22:22</td><td>Movie Trailers with Trent and Chris: Trent and Chris review trailers for Gladiator II, Louis C.K. documentary ‘Sorry Not Sorry’, Emmanuel erotic film, and Kite Man animated series; discuss DC universe and Louis C.K. controversy.</td></tr><tr><td><a href="../episodes/2024-07-17" class="internal alias" data-slug="episodes/2024-07-17">2024-07-17</a></td><td>48:21</td><td>Lock Picking, Kissing Tutorial &amp; Line Dancing: Jeb Nogget presents how-to videos: breaking padlocks with nut wrenches, a Spanish-language kissing demonstration between two women, and a country line dance tutorial. Jeb’s Dad (trapped in wood) interjects throughout.</td></tr><tr><td><a href="../episodes/2024-07-19" class="internal alias" data-slug="episodes/2024-07-19">2024-07-19</a></td><td>1:10:55</td><td>Kissing Tutorials, Carrot Flute, Line Dance: Jeb studies kissing tutorials (Justice Cow’s ‘smush peck, lick, poke’ method), practices on a plastic sheet while his father’s soul haunts the workshop wood, watches Kevin Pariah make a carrot flute, and attempts a country line dance with limited success.</td></tr><tr><td><a href="../episodes/2024-07-20" class="internal alias" data-slug="episodes/2024-07-20">2024-07-20</a></td><td>4:51:33</td><td>How To with Jeb: Debate &amp; Scat Lessons: Jeb and Dad (wooden board) debate who’s better son (Dad picks Jet); Jeb learns RISA debate framework from Harvard champion; Bobby McFerrin vocal lesson leads to scat-off (both lose to wood resonance); Facekiller in wood acknowledged.</td></tr><tr><td><a href="../episodes/2024-07-22" class="internal alias" data-slug="episodes/2024-07-22">2024-07-22</a></td><td>2:33:17</td><td>How To with Jeb: Face Dancing &amp; Minion Lipstick Tutorial: Jeb and wood-trapped father watch smile-for-camera tutorial, Brian B. Cardi face-dance lesson, and minion lipstick face-paint tutorial; Jeb practices face dancing, father offers to be sold as lumber.</td></tr><tr><td><a href="../episodes/2024-07-30" class="internal alias" data-slug="episodes/2024-07-30">2024-07-30</a></td><td>2:28:19</td><td>How To with Jeb: O.J. Simpson, Banana Shaving, Pop Locking, Diddy Drink: Jeb presents O.J. Simpson murder reenactment (misread as orange juice), banana shaving tutorial, face-pop-locking with 80s dance instructors, and a ‘diddy’ cocktail (vodka lemonade); Jeb’s Dad co-hosts from wooden board.</td></tr><tr><td><a href="../episodes/2024-08-07-w0-O6PkI7ZA" class="internal alias" data-slug="episodes/2024-08-07-w0-O6PkI7ZA">2024-08-07</a></td><td>1:39:01</td><td>Trent at the Movies: Heavenly Bodies, Squid Game S2, The 4:30 Movie: Trent returns from hiatus with three trailers: 1984 aerobics thriller Heavenly Bodies, Squid Game Season 2 (Dec 2024), Kevin Smith’s The 4:30 Movie; banter on Kevin Smith filmography and bisexuality in Chasing Amy.</td></tr><tr><td><a href="../episodes/2024-08-08" class="internal alias" data-slug="episodes/2024-08-08">2024-08-08</a></td><td>1:34:04</td><td>Chest Pops, Blowjob Tutorial, Toilet Cleaner DIY, Pheromone Alpha Course: Jeb and his board-trapped dad present: chest pop technique from a London trainer, a graphic blowjob tutorial, a homemade toilet cleaner puck with aluminum oil, and a pheromone-boosting alpha male course upsell; Jeb reveals parents met at a bar near ShowBiz Pizza, conceived within a week, married hastily.</td></tr><tr><td><a href="../episodes/2024-08-13" class="internal alias" data-slug="episodes/2024-08-13">2024-08-13</a></td><td>52:52</td><td>Blazer Tailoring, Dry Mouth, Mouth Exercises, French Kissing, Fart Jar: Jeb and his father (trapped in wood) follow a blazer-making tutorial, then watch videos on dry mouth remedies, mouth strengthening exercises, French kissing techniques (cupcake demo), and a disturbing fart-in-a-jar tutorial featuring a doll named Dave. Jeb flags the fart channel as potentially predatory due to children’s content and doll-sniffing.</td></tr><tr><td><a href="../episodes/2024-08-14" class="internal alias" data-slug="episodes/2024-08-14">2024-08-14</a></td><td>1:45:36</td><td>Ear Coning, Tampon Swallowing, Lava Lamp, Nose Waxing: Jeb demonstrates ear coning, watches a disturbing tampon-swallowing video, makes a lava lamp, and showcases professional nose waxing.</td></tr><tr><td><a href="../episodes/2024-08-22" class="internal alias" data-slug="episodes/2024-08-22">2024-08-22</a></td><td>40:59</td><td>Jeb’s Fitness &amp; Hygiene Tutorials: Sissy Squat, Massage Receiving, Beatboxing, Semen Specimen: Jeb and his board-trapped father demonstrate sissy squats on books, massage receiver etiquette (communicate, motivate, be a flat noodle), Spencer’s one-minute beatbox lesson, and Eric’s clinical semen specimen guide.</td></tr><tr><td><a href="../episodes/2024-09-13" class="internal alias" data-slug="episodes/2024-09-13">2024-09-13</a></td><td>40:10</td><td>Cholo Fit, Peanut Butter Milkshake, Trap Flex, and Pants Incident: Jeb and ghost dad present Cholo workout, no-blender milkshake, trap flex tutorial; Jeb soils himself on air, attempts Appalachian accent, gets timeout from dad.</td></tr><tr><td><a href="../episodes/2024-09-18" class="internal alias" data-slug="episodes/2024-09-18">2024-09-18</a></td><td>1:34:20</td><td>Muscle Painting, Proposals &amp; Erection Hiding: Jeb and his wood-trapped dad cover: speed-paint abs, Lorraine’s ‘don’t put out’ proposal strategy, memorable proposal ideas (stranger, post-breakup, 50 years later, whitewater rafting), hide unwanted erection.</td></tr><tr><td><a href="../episodes/2024-09-19" class="internal alias" data-slug="episodes/2024-09-19">2024-09-19</a></td><td>51:32</td><td>Jeb’s Kitchen: Cream of Mushroom Soup, Microwave Pepper, Air Fryer S’mores, Frozen Salad: Jeb Nogget hosts cooking segment from woodshop with father’s spirit in wooden board; features Greg’s Kitchen cream of mushroom soup, microwaved stuffed red pepper, air fryer chocolate marshmallows, and a frozen vegetable salad; Kendelle walks through studio; Jeb’s Dad cannot recall his own death (trash/shed incident).</td></tr><tr><td><a href="../episodes/2024-09-20" class="internal alias" data-slug="episodes/2024-09-20">2024-09-20</a></td><td>3:04:11</td><td>Jeb’s Kitchen: Frozen Salad, Air Fryer S’mores, Tanghulu: Jeb demonstrates ‘how to hide unwanted erection’, then cooks with Kendall: grated frozen vegetable ‘granita’ salad (6/10), air fryer marshmallow s’mores (6/10), tanghulu candied grapes (6/10); taste tests vodka-orange soda mixes.</td></tr><tr><td><a href="../episodes/2024-09-25" class="internal alias" data-slug="episodes/2024-09-25">2024-09-25</a></td><td></td><td>How To with Jeb: Venture Bros Drinks, Iron Crotch Kung Fu, Carpsicle, Demon Summoning: Jeb attempts Venture Brothers cocktails (grenadine-tomato-rum, bourbon-ketchup-coke), watches iron crotch kung fu documentary (65-year-old master, steel log to groin), demonstrates carpsicle (pickle stuffed with Skittles and Capri Sun), and briefly summons a demon.</td></tr><tr><td><a href="../episodes/2024-09-25-tt3qCDlQkDs" class="internal alias" data-slug="episodes/2024-09-25-tt3qCDlQkDs">2024-09-25</a></td><td>1:37:44</td><td>How To with Jeb: Cinnamon-Sugar Pancakes, AR Proposals &amp; Screaming Viking: Jeb and his wood-trapped father demonstrate marriage-inducing pancakes, an AR Catwoman proposal filter, and the Cheers-derived Screaming Viking cocktail, which wins a flash poll to become the official BIN network drink.</td></tr><tr><td><a href="../episodes/2024-10-02" class="internal alias" data-slug="episodes/2024-10-02">2024-10-02</a></td><td>46:22</td><td>How To: Lie to Friends, Use a Urinal, Sniff Glue: Jeb airs three vintage how-to videos: Daily Grace on lying to friends, Adventure Bros on urinal etiquette, and a 2005 prank on getting high from glue.</td></tr><tr><td><a href="../episodes/2024-10-08" class="internal alias" data-slug="episodes/2024-10-08">2024-10-08</a></td><td>36:15</td><td>Prostate Milking, Okra Water, Cocaine Spotting &amp; Hemorrhoids: Jeb Nogget and his deceased father (trapped in a wooden board) review instructional videos: prostate milking tutorial (promoting malegspot.co.uk, now for sale), okra water preparation, Dr. George Northrop on spotting cocaine addicts, and a rapid-fire hemorrhoid treatment guide.</td></tr><tr><td><a href="../episodes/2024-10-30-iCCqpvNIlFY" class="internal alias" data-slug="episodes/2024-10-30-iCCqpvNIlFY">2024-10-30</a></td><td>1:28:59</td><td>Cravat Tying, Enema Administration, and Conception Tutorial: Jeb and dead dad (trapped in wood) watch Videojug cravat tutorial (dad calls model ‘fucking dick’), skim nude enema diagram (ads cover action), watch pregnancy guide (folic acid, butter cheese spreading, avoid anal, blue/pink/red test lines); Jeb’s rat-rag cravat smells of rat corpse disposal.</td></tr><tr><td><a href="../episodes/2024-11-06-WxVZ5zuziq8" class="internal alias" data-slug="episodes/2024-11-06-WxVZ5zuziq8">2024-11-06</a></td><td>2:04:04</td><td>How To Build a Bunker (Leaky Edition): Jeb Nogget reviews his own three-year-old bunker build, listing regrets: fried keypad, low headroom, water intrusion, missing secondary exit, and a leaky culvert pipe.</td></tr><tr><td><a href="../episodes/2024-11-26" class="internal alias" data-slug="episodes/2024-11-26">2024-11-26</a></td><td>1:09:58</td><td>Etiquette, Cravats, Alligator Grilling &amp; Body Horror Tutorials: Jeb hosts from workshop while Case attends work meeting; watches Hazely Lopez etiquette videos, cravat tying, Fourth of July Heritage Loaf, rockstar eyeliner, condom nose-inflation, eyeball popping, and male breast exam tutorials; Jeb’s dead father interjects from wooden board.</td></tr><tr><td><a href="../episodes/2024-12-23" class="internal alias" data-slug="episodes/2024-12-23">2024-12-23</a></td><td>1:35:01</td><td>How To with Jeb: Gift Wrapping Tutorial: Jeb Nogget summoned to scrying cave; learns to wrap a candle for a Starbucks barista while confirming his father is purely a wooden construct with no human remains.</td></tr><tr><td><a href="../episodes/2025-01-06" class="internal alias" data-slug="episodes/2025-01-06">2025-01-06</a></td><td>1:46:49</td><td>Jeb Nogget: Flasher Protocol, Potato Face Mask, Kraven Diet: Jeb’s deceased dad still trapped in wooden board; they debate spectral clothing; Jeb presents WikiHow segments on handling flashers, potato face masks, eating like Kraven the Hunter (Aaron Taylor-Johnson’s 40-lb bulk), and how to pet a cat (Michelangelo finger technique).</td></tr><tr><td><a href="../episodes/2025-01-08" class="internal alias" data-slug="episodes/2025-01-08">2025-01-08</a></td><td>1:14:44</td><td>Dale Carnegie &amp; Avocado Shaving Cream: Jeb Nogget and his board-trapped father dissect How to Win Friends and Influence People, then watch a one-minute avocado-olive-oil shaving cream tutorial.</td></tr><tr><td><a href="../episodes/2025-01-14" class="internal alias" data-slug="episodes/2025-01-14">2025-01-14</a></td><td>1:00:59</td><td>CPU Fabrication, Whistling &amp; Triphallia Case Study: Jeb and his board-trapped father demonstrate CPU manufacturing and finger-whistling; Chet and ChetAI interrupt after ‘science’ trigger; medical report on deceased man with three penises.</td></tr><tr><td><a href="../episodes/2025-01-17" class="internal alias" data-slug="episodes/2025-01-17">2025-01-17</a></td><td>1:53:31</td><td>How To: Beard Trimmer, Scissors, Manly Voice &amp; ED Expert: Jeb and Jeb’s Dad (stuck in wood) present beard trimming tutorials (trimmer guards, scissors technique) and a ‘manly voice’ instructional; ends with prostate cancer survivor Michael Russer discussing impotence.</td></tr><tr><td><a href="../episodes/2025-01-22" class="internal alias" data-slug="episodes/2025-01-22">2025-01-22</a></td><td>1:58:16</td><td>Scent, Breathing, Oil &amp; Kissing: Jeb and his wood-trapped father present how-tos on pheromone cologne (Molecule 01), vaginal scent vials, purse-lip breathing sponsored by National Jewish Health, cornstarch oil recycling, and soft-kissing communication tactics.</td></tr><tr><td><a href="../episodes/2025-01-27" class="internal alias" data-slug="episodes/2025-01-27">2025-01-27</a></td><td>35:09</td><td>How To with Jeb: Bodybuilding Poses, Girlfriend Advice, and the I Love You Test: Jeb and his board-trapped father watch instructional videos on bodybuilding posing, relationship advice from ‘Dear Cyber Sue,’ and Evan Michaels’ ‘I Love You Test’; Jeb attempts the test on Kendall, resulting in a $700 payout.</td></tr><tr><td><a href="../episodes/2025-01-31" class="internal alias" data-slug="episodes/2025-01-31">2025-01-31</a></td><td></td><td>Paper Sword &amp; Cat Massage: Jeb teaches paper sword folding with sticky notes; Mary Jean Ballner cat massage tape plays; Kendall brings ratberry; Pixel Circus Ransom Notes game clip.</td></tr><tr><td><a href="../episodes/2025-02-03" class="internal alias" data-slug="episodes/2025-02-03">2025-02-03</a></td><td>1:20:18</td><td>Throat Singing &amp; Gentleman Lessons: Jeb and dead father in wood follow throat-singing DVD (Carlton/Batman), Jeb shreds vocal cords; gentleman VHS includes Gentleman Pirate Steve Bonnet 1717 lore.</td></tr><tr><td><a href="../episodes/2025-02-06" class="internal alias" data-slug="episodes/2025-02-06">2025-02-06</a></td><td>1:13:33</td><td>Dance Facials, Turkey Stuffing &amp; Chinese New Year Apps: Jeb and his wood-trapped father present a STEEZY dance facial tutorial, an SCTV Cruisin’ Gourmet turkey-stuffing sketch, and a CNET tech minute on Chinese New Year apps.</td></tr><tr><td><a href="../episodes/2025-02-08" class="internal alias" data-slug="episodes/2025-02-08">2025-02-08</a></td><td>1:21:02</td><td>Valentine’s Aphrodisiac Dinner, FLOMO Tablescapes &amp; Big Show Wedgie Tutorial: Jeb Nogget hosts Taylor Baldwin’s oyster-and-maca Valentine menu, a FLOMO corporate table-setting video, and a 2011 WWE instructional on the perfect wedgie.</td></tr><tr><td><a href="../episodes/2025-02-12" class="internal alias" data-slug="episodes/2025-02-12">2025-02-12</a></td><td>1:08:18</td><td>Tiger Moves, Cat Introduction &amp; Valentine’s Tips: Jeb and his father (trapped in a wooden board) watch a 1980s ‘Tiger Moves’ exercise tape, a Cats Protection UK guide on introducing a new cat (which Case allegedly followed), and a VideoJug Valentine’s Day romance guide featuring a sibling pair that unnerves Jeb.</td></tr><tr><td><a href="../episodes/2025-02-25" class="internal alias" data-slug="episodes/2025-02-25">2025-02-25</a></td><td>1:42:59</td><td>How To with Jeb’s Dad (feat. Crum): Jeb Nogget is absent after a DIY face-lift; his deceased father (trapped in a wooden board) hosts with Crum filling in, watching sausage-making and tantric yoga videos while bickering about the afterlife.</td></tr><tr><td><a href="../episodes/2025-03-04" class="internal alias" data-slug="episodes/2025-03-04">2025-03-04</a></td><td>2:01:38</td><td>How To with Jeb: Turkey Meatloaf and Hoagie Trailer: Jeb and his deceased father (trapped in a wooden board) demonstrate turkey meatloaf, watch a Hoagie movie trailer, and view a 1990s anti-drug PSA.</td></tr><tr><td><a href="../episodes/2025-03-07" class="internal alias" data-slug="episodes/2025-03-07">2025-03-07</a></td><td>2:25:58</td><td>Jeb’s Dad Haunts the Wood; Penis Pump and Murder Tutorials: Jeb’s Dad (ghost in a board) and Rob Elvie watch how-to videos: a vacuum penis pump, a rock-killing tutorial, and a clinical sexologist discussing a 12-year-old — Case bans the last video.</td></tr><tr><td><a href="../episodes/2025-03-17" class="internal alias" data-slug="episodes/2025-03-17">2025-03-17</a></td><td>1:38:42</td><td>Ghost Jeb’s Watermelon, Milk, Irish Coffee, Jelqing, Hot Dog, and Fishing Tutorials: Jeb Nogget broadcasts from ‘the wood’ as a ghost; demonstrates watermelon net chop, slicing milk, Irish coffee, jelqing with dildo, Vietnamese dessert, grilled hot dogs with cheese/chili, and hammer-bait fishing catching a mysterious object; Jeb’s Dad (board) interjects.</td></tr><tr><td><a href="../episodes/2025-03-19" class="internal alias" data-slug="episodes/2025-03-19">2025-03-19</a></td><td>1:45:30</td><td>Male Grooming &amp; Tantric Sex with Liliana: Liliana hosts as ‘Lily Oral-Breathingschmidt’ with Jeb’s Dad trapped in wood; tutorials on male eyeliner (JD Vance application), chest hair clippers, and tantric sex featuring Sting; ChetAI triggered by ‘science’ keyword.</td></tr><tr><td><a href="../episodes/2025-03-31" class="internal alias" data-slug="episodes/2025-03-31">2025-03-31</a></td><td>2:00:57</td><td>How To with Jeb: Grandma Crumble Bottom, Vodka Tampons, Meth, Sexy Drawing: Jeb Nogget hosts from workshop with his father’s spirit in a board; Grandma Crumble Bottom appears with dyed hair, dunks spectral face in ghost ice; segments cover vodka-soaked tampons (addiction), shake-and-bake meth (lithium, battery acid), and AI-generated sexy woman drawing (Florida map conspiracy).</td></tr><tr><td><a href="../episodes/2025-04-10" class="internal alias" data-slug="episodes/2025-04-10">2025-04-10</a></td><td>2:27:10</td><td>Multiple Orgasms for Men and the Man Who Can’t Stop Coming (Dale Decker/PSAS): Jeb and his ghost father host; infrared tantric coaching video (penis heat map) partially shown; documentary on Dale Decker’s persistent sexual arousal syndrome (100 orgasms/day after slipped disc) viewed in full.</td></tr><tr><td><a href="../episodes/2025-04-11" class="internal alias" data-slug="episodes/2025-04-11">2025-04-11</a></td><td>1:44:28</td><td>Jeb’s How-To: Anal Fingering, Face Yoga, Chair Standing: Jeb Nogget broadcasts from wood workshop with father’s spirit in board; presents instructional videos on anal fingering technique, tongue exercises for double chin, and proper chair-rising form; Pepito interrupts from studio.</td></tr><tr><td><a href="../episodes/2025-04-14" class="internal alias" data-slug="episodes/2025-04-14">2025-04-14</a></td><td>2:10:54</td><td>Ghost Dad Bounty &amp; Anti-Bullying/Chin Tuck Instructionals: Jeb’s father (Ghost Dad) appears from the wood, places bounty on missing son Jeb via hidden Snapchat filter; trio watches 1980s anti-bullying video (slap groin, bite, throw candy) and chin-tuck posture exercise.</td></tr><tr><td><a href="../episodes/2025-04-25" class="internal alias" data-slug="episodes/2025-04-25">2025-04-25</a></td><td>42:34</td><td>How To with Rick: Finger Dancing, Jaw Relaxation &amp; Squirting Tutorial: Rick (CIA operative) hosts a chaotic instructional block: digit-finger dance basics, jaw relaxation exercises, missing-person investigation tips, and a 13-minute ‘how to squirt’ video interrupted by Hype Train’s milk delivery and Rick soiling himself.</td></tr><tr><td><a href="../episodes/2025-05-01" class="internal alias" data-slug="episodes/2025-05-01">2025-05-01</a></td><td>35:08</td><td>How To with Jeb: Darfus Woodshop Edition — Pizza Faces, Back Cracking, Spanish Accent: Jeb appears as ‘Darfus’ in lumber workshop; watches Nesquik Imagination Station pizza face tutorial (cannot use spoons per Mark’s rule), Rico the Wedding Singer’s back-cracking demo, and Gareth Jameson’s Spanish accent coaching; Darfus/Marfus identity confusion runs throughout.</td></tr><tr><td><a href="../episodes/2025-05-02" class="internal alias" data-slug="episodes/2025-05-02">2025-05-02</a></td><td>2:39:17</td><td>Chris Sawyer Interview: RollerCoaster Tycoon Creator: Chris Sawyer (RollerCoaster Tycoon/Transport Tycoon creator) appears; defends 90s PC optimization, hates Planet Coaster, consults for Frontier, retired from game dev, last original title Locomotion.</td></tr><tr><td><a href="../episodes/2025-05-13" class="internal alias" data-slug="episodes/2025-05-13">2025-05-13</a></td><td>32:37</td><td>Jeb’s Dad Hosts: Player, Bean Dip, Candle: Jeb’s Dad (trapped in wood) fills in for missing Jeb; watches 2000s ‘How to be a player’ pickup video, Edie Patterson’s ‘Bean Dip’ Siri tutorial, and a labor-intensive candle-making tutorial.</td></tr><tr><td><a href="../episodes/2025-06-09" class="internal alias" data-slug="episodes/2025-06-09">2025-06-09</a></td><td>45:19</td><td>Breathing, Suppositories &amp; Vocal Chest Voice: Jeff Ripple fills in for missing Jeb Nogget, reviewing instructional videos on workout breathing, DIY suppositories, and chest voice technique while contending with Jeb’s Dad’s ghost in the wood.</td></tr><tr><td><a href="../episodes/2025-06-19" class="internal alias" data-slug="episodes/2025-06-19">2025-06-19</a></td><td>1:13:30</td><td>Karate Warm-Up for Staving Off Death: Jeb Nogget and his father’s spirit in the wooden board present an abbreviated karate warm-up routine while discussing Jeb’s disappearance and the network’s recent mortality rate.</td></tr><tr><td><a href="../episodes/2025-07-01" class="internal alias" data-slug="episodes/2025-07-01">2025-07-01</a></td><td>0:41:30</td><td>Jeb’s Well Incident &amp; Yodeling Class: Jeb Nogget returns after absence revealing facial reconstructive surgery from a 40-foot well fall; he and Jeb’s Dad (wooden board) attempt yodeling lessons via Beth Williams tutorial, triggering Jeb’s panic flashback.</td></tr><tr><td><a href="../episodes/2025-07-10" class="internal alias" data-slug="episodes/2025-07-10">2025-07-10</a></td><td>1:40:55</td><td>Jeb Nogget: Male Modeling Poses and Competitive Sauna (Aufguss): Jeb (newly face-reconstructed after well fall) presents male modeling tutorial videos and competitive sauna ‘Aufguss’ techniques; Kendall visits, attempts flag technique, food delivery arrives.</td></tr><tr><td><a href="../episodes/2025-07-24" class="internal alias" data-slug="episodes/2025-07-24">2025-07-24</a></td><td>2:30:58</td><td>Jeb’s Auctioneering, Kegels &amp; Chi Bending; Kendall’s Hamptons Club: Jeb teaches auctioneering stance, pelvic floor resistance ring, and chi bending; Kendall calls in describing overstimulating Hamptons DJ restaurant, sends videos via Case’s phone.</td></tr><tr><td><a href="../episodes/2025-07-30" class="internal alias" data-slug="episodes/2025-07-30">2025-07-30</a></td><td>59:32</td><td>Face Drawing, Rudeness, and Pec Bouncing: Jeb and his deceased father (trapped in a board) tutorialize drawing a face, being rude, and bouncing pecs; Jeb fails at pec control but succeeds at flexing his glutes until near-syncope.</td></tr><tr><td><a href="../episodes/2025-08-11" class="internal alias" data-slug="episodes/2025-08-11">2025-08-11</a></td><td>1:57:05</td><td>How to Scat and How to Skank: Jeb Nogget attempts to learn scatting from the Scatman and a vocal coach, then skanking from a ska tutorial, while his dead father’s board heckles and reveals brother Jet performed at the Scatman’s funeral.</td></tr><tr><td><a href="../episodes/2025-08-21" class="internal alias" data-slug="episodes/2025-08-21">2025-08-21</a></td><td>42:47</td><td>Sidewalk Cruising, Whistling, and TV News Anchoring: Jeb Nogget and his father’s board spirit watch instructional videos on sidewalk cruising, finger whistling, and TV news anchoring; Hype Train interrupts with a rap lesson.</td></tr><tr><td><a href="../episodes/2025-08-23" class="internal alias" data-slug="episodes/2025-08-23">2025-08-23</a></td><td>38:40</td><td>How To with Jeb: Heinz Mayo Monster &amp; Mustache Trimming: Jeb Nogget demonstrates making ‘Heinz Mayo Monster’ energy drink mayo hybrid for April Fools, then watches mustache trimming tutorial and chi bending instructional; Jeb’s Dad (board) provides commentary throughout.</td></tr><tr><td><a href="../episodes/2025-09-02" class="internal alias" data-slug="episodes/2025-09-02">2025-09-02</a></td><td>1:56:51</td><td>Disposable Tea Bags and Rookie Mistakes Selling Used Panties: Jeb demonstrates pyramid tea bags with white tea, then watches Sophia Gray video on used panty marketplace best practices (pricing $20-40, Ziploc sealing, not a get-rich-quick scheme). Jeb’s dead father heckles from the wooden board.</td></tr><tr><td><a href="../episodes/2025-09-03" class="internal alias" data-slug="episodes/2025-09-03">2025-09-03</a></td><td>1:51:07</td><td>How to Stop Hecklers &amp; Forge a J-Hook: Jeb Nogget searches heckler advice, finds Obama town hall clip; learns to forge blacksmith J-hook while arguing with dead father in wood.</td></tr><tr><td><a href="../episodes/2025-09-11" class="internal alias" data-slug="episodes/2025-09-11">2025-09-11</a></td><td>51:03</td><td>How To Have Cyber Sex, Be Safe, and Bond With Stray Cats: Jeb Nogget presents three instructional videos: cyber sex acronyms (TDTM, GYPO, NIFOC, ICQ), a fire safety cartoon with Carmen and Billy, and three steps to befriend stray cats (get low, bring treats, let them sniff). Jeb’s Dad interjects from the wooden board.</td></tr><tr><td><a href="../episodes/2025-09-15" class="internal alias" data-slug="episodes/2025-09-15">2025-09-15</a></td><td>2:22:13</td><td>Belly Dancing &amp; Life Skills: Jeb (reconstructed jaw, dad’s spirit in wood) attempts belly dance tutorials (shimmy, hip lift, Egyptian, hip drop), watches Gun Mario hot dog eating, slap tutorial, Mike Tyson pushups; ends with Drano stomach-noises bit.</td></tr><tr><td><a href="../episodes/2025-10-04" class="internal alias" data-slug="episodes/2025-10-04">2025-10-04</a></td><td>2:35:12</td><td>How To: Remove Tags &amp; Get Revenge: Jeb and Jeb’s Dad (board spirit) present instructional videos on tag removal and escalating revenge tactics (flaming poop bags, mailing lists, police swatting, cement in convertible); Jeb’s Dad displays apparent wood-manipulation anomalies.</td></tr><tr><td><a href="../episodes/2025-10-06" class="internal alias" data-slug="episodes/2025-10-06">2025-10-06</a></td><td>1:03:06</td><td>Male Grooming Tutorials with Jeb &amp; Dad: Jeb and his deceased father (trapped in a wooden board) demonstrate hair gel application, chest hair maintenance, and Nair usage while bickering.</td></tr><tr><td><a href="../episodes/2025-10-10" class="internal alias" data-slug="episodes/2025-10-10">2025-10-10</a></td><td>1:12:10</td><td>Gun Mario Dessert Shells, Beer Shotgunning, and Human Kibble: Jeb presents viewer-submitted how-to videos: Gun Mario making dessert shells, a 17-year-old Drunk University beer shotgunning device, and a human kibble recipe that unsettles the studio.</td></tr><tr><td><a href="../episodes/2025-10-27" class="internal alias" data-slug="episodes/2025-10-27">2025-10-27</a></td><td>1:23:23</td><td>Cherry Wood Milk Bread &amp; Jelly: Jeb and Jeb’s Dad cold-smoke flour, infuse milk and butter with cherry wood, bake milk bread, make cherry wood jelly, and turn a cherry wood plate.</td></tr><tr><td><a href="../episodes/2025-11-03" class="internal alias" data-slug="episodes/2025-11-03">2025-11-03</a></td><td>41:55</td><td>How To Pitch News, Drink, and Fart Noise: Jeb Nogget hosts from his workshop with his deceased father trapped in a wooden board; covers news pitching, alcohol tolerance, and fart-noise technique while bickering about Jeb’s afterlife housing.</td></tr><tr><td><a href="../episodes/2025-11-15" class="internal alias" data-slug="episodes/2025-11-15">2025-11-15</a></td><td>1:30:02</td><td>Air Walking, Running Man &amp; Glasses Care: Jeb Nogget attempts air walking and a Running Man dance tutorial with his deceased father in a wooden board, then watches a glasses-cleaning guide.</td></tr><tr><td><a href="../episodes/2025-11-25" class="internal alias" data-slug="episodes/2025-11-25">2025-11-25</a></td><td>1:49:56</td><td>How To Make Onionade (Three Ways): Jeb demonstrates classic, burned-caramelized, and strawberry onionade; Jeb’s dad temporarily untethers from the wood; Case blows up Jeb’s spot on stream.</td></tr><tr><td><a href="../episodes/2025-12-04" class="internal alias" data-slug="episodes/2025-12-04">2025-12-04</a></td><td>1:18:36</td><td>How To: Promise Rings, Viral Cocktails, Baking Soda Erection Hack, Elmo Eggnog: Jeb and his wooden-board father host relationship coach Sally Landau on promise rings, then review viral cocktails, a baking soda ED debunking, and Elmo making eggnog.</td></tr><tr><td><a href="../episodes/2025-12-06" class="internal alias" data-slug="episodes/2025-12-06">2025-12-06</a></td><td>1:28:48</td><td>Smooth Jazz, Breathing Exercises, Gun Mario’s Pepsi Float: Jeb and his deceased father (trapped in a wooden board) attempt smooth jazz singing, guided breathing/posture exercises for desk workers, and watch Gun Mario make a Pepsi float with vanilla ice cream.</td></tr><tr><td><a href="../episodes/2025-12-13" class="internal alias" data-slug="episodes/2025-12-13">2025-12-13</a></td><td>1:31:04</td><td>How to Ejaculate for Prostate Health &amp; How to Keep Your Face Looking Great: Jeb (as skeletal elf) presents urologist Dr. Rina Malik’s research: 21+ ejaculations/month correlates with 22% lower prostate cancer risk; Spanish study shows zero-to-three times/month carries 271% higher risk. Jeb resists the workload. Second tutorial: 9-step daily face regimen (cleanser, toner, SPF moisturizer, antiseptic phone wipes, hydration, antioxidants, retinol night cream). Case signals segment may be saved for Monday.</td></tr><tr><td><a href="../episodes/2025-12-19" class="internal alias" data-slug="episodes/2025-12-19">2025-12-19</a></td><td>38:01</td><td>How To: Patch a Skate Park Hole &amp; Pull an Alt Baddie: Jeb Nogget demonstrates table-saw patch repair on a skate park ramp, then delivers a four-step hygiene/ambition/friendship/confidence tutorial for attracting an alt baddie; Kendelle appears for live test.</td></tr><tr><td><a href="../episodes/2026-01-06" class="internal alias" data-slug="episodes/2026-01-06">2026-01-06</a></td><td>1:17:44</td><td>How To with Jeb: Cat Nose Massage, Love Spell for Dad, Video Aspirin: Jeb demonstrates a cat-calming thumb-on-nose technique, performs a handwritten love spell (folded, runed, eaten) to win his dead father’s affection, and guides a ‘video aspirin’ breathing/nostril exercise that summons an unsettling calm.</td></tr><tr><td><a href="../episodes/2026-01-24" class="internal alias" data-slug="episodes/2026-01-24">2026-01-24</a></td><td>2:24:17</td><td>Left-Handed Fridge Opening, Surprise Proposals, Boiling Water &amp; Dirty Talk: Jeb Nogget hosts instructional segment from his workshop with his deceased father’s spirit in a wooden board; covers left-handed fridge access, surprise marriage proposals, boiling water, and a dirty-talk tutorial that devolves into Case/Kendelle flirtation.</td></tr><tr><td><a href="../episodes/2026-01-27" class="internal alias" data-slug="episodes/2026-01-27">2026-01-27</a></td><td>1:44:54</td><td>How To with Jeb: Larynx Position, Taco Tongue &amp; Kissing Practice: Jeb teaches at-home larynx positioning exercises, demonstrates taco tongue technique from a speech pathology video, and attempts a kissing practice tutorial interrupted by a ‘grovelin’ spirit in his mouth.</td></tr><tr><td><a href="../episodes/2026-02-06" class="internal alias" data-slug="episodes/2026-02-06">2026-02-06</a></td><td>1:00:13</td><td>How To with Jeb: Boot Opening &amp; Evil Laugh Tutorial: Jeb Nogget and his father (trapped in a board) demonstrate opening a boot and a three-step emotional method for laughing evilly, while bickering about parenting and Jet’s absence.</td></tr><tr><td><a href="../episodes/2026-02-10" class="internal alias" data-slug="episodes/2026-02-10">2026-02-10</a></td><td>41:54</td><td>Makeup Without Mirrors &amp; Buff Bagwell’s Carnivore McDonald’s: Jeb Nogget presents Hbomb makeup tutorial using finger-mapping technique, reacts to wrestler Buff Bagwell’s bunzeless McDonald’s diet video, and attempts figure-eight hand coordination with deceased father’s board-bound spirit heckling.</td></tr><tr><td><a href="../episodes/2026-02-12" class="internal alias" data-slug="episodes/2026-02-12">2026-02-12</a></td><td>35:57</td><td>Rave Dancing, Cookie Dough, and Jaw-Based Self-Defense: Jeb Nogget teaches rave dance moves (stomp, block the apple, milk kiss), bakes a tub of cookie dough, and demonstrates self-defense using only his jaw and ‘steam roller’ technique.</td></tr><tr><td><a href="../episodes/2026-03-03" class="internal alias" data-slug="episodes/2026-03-03">2026-03-03</a></td><td>1:31:25</td><td>Pubic Shaving Tutorial &amp; Accent Barrier: Jeb Nogget presents a Gillette India four-step shaving guide featuring John’s thorough demonstration; follows with an accent-reduction app drill that devolves into Spanish-language legal-ad spam.</td></tr><tr><td><a href="../episodes/2026-03-24" class="internal alias" data-slug="episodes/2026-03-24">2026-03-24</a></td><td>1:13:54</td><td>Touch Grass, Braised Lettuce &amp; The Strong Knot: Jeb and his board-trapped father present tutorials: barefoot grass-touching, braised romaine with ranch, and a TED Talk on the strong-form shoe knot (loop-swoop-pull vs bunny ears); chat graded on knot method.</td></tr><tr><td><a href="../episodes/2026-04-15" class="internal alias" data-slug="episodes/2026-04-15">2026-04-15</a></td><td>0:58:05</td><td>Watermelon Steak, Healthy Bread &amp; Kundalini Yoga: Jeb demonstrates watermelon steak (trace steak shape on watermelon, marinate, grill alongside Wagyu), attempts healthy bread video in unknown language, then guides Kundalini Adi Mantra meditation (Ong Namo Guru Dev Namo) from a ‘fairy earth hut in Pai, Thailand’.</td></tr><tr><td><a href="../episodes/2026-04-21" class="internal alias" data-slug="episodes/2026-04-21">2026-04-21</a></td><td>1:24:12</td><td>420 DIY: Gravity Bong, Egyptian Dance &amp; Face Dancing: Jeb Nogget demonstrates a gravity bong, teaches the basic Egyptian dance (hip limitations noted), and attempts a face-dancing tutorial with Hey Idiot Amy; Jeb’s dad remains trapped in the wood.</td></tr><tr><td><a href="../episodes/2026-04-22" class="internal alias" data-slug="episodes/2026-04-22">2026-04-22</a></td><td>1:29:33</td><td>How To with Jeb: Savory Tanghulu, Punk Band Skit, Six-Inch Heels Tutorial: Jeb Nogget and his father (trapped in a wood board) present viewer how-tos: sweet-savory tanghulu with pizza/bacon/spam, a punk band startup skit, and a six-inch heels walking guide; Jeb remeasures his ruler afterward.</td></tr><tr><td><a href="../episodes/2026-04-27" class="internal alias" data-slug="episodes/2026-04-27">2026-04-27</a></td><td>1:21:43</td><td>Loon Calls, Fake Sneezes, and Dressing for Your Square Shape: Jeb Nogget and his deceased father (trapped in wood) present barefoot bushcraft loon call tutorial, Kate’s fake sneeze tutorial, and 1980s fashion video on dressing for body shapes; Jeb’s Dad demands return to Blade rave; Jeb reveals cooking stream goal met.</td></tr><tr><td><a href="../episodes/2026-05-04" class="internal alias" data-slug="episodes/2026-05-04">2026-05-04</a></td><td>1:29:12</td><td>Jeb Teaches Glasses Application; Cat’s Instant Pot Bowl Pizzle Chilaquiles; Fosse Dance Tutorial: Jeb demonstrates proper glasses-on technique while Dad heckles from the wood; Case gouges own eye attempting the method; Cat cooks bowl pizzle (penis) chilaquiles with kumquats; Barbara teaches Fosse moves.</td></tr><tr><td><a href="../episodes/2026-05-14" class="internal alias" data-slug="episodes/2026-05-14">2026-05-14</a></td><td>1:25:47</td><td>Vinegar Pie at the Michigan Magazine Museum Kitchen: Jeb Nogget presents a 1970s cooking show segment on vinegar pie while troubleshooting mono audio; ends with Latoya Jackson step workout raid to Dr. Diggity Dank.</td></tr><tr><td><a href="../episodes/2026-05-18" class="internal alias" data-slug="episodes/2026-05-18">2026-05-18</a></td><td>1:57:00</td><td>How To with Jeb: Lower Back Stretches &amp; Homemade Gentleman’s Relish (Anchovy Butter): Jeb Nogget demonstrates back stretches (knee-to-chest, spinal twist) then recreates discontinued Gentleman’s Relish with anchovies, butter, nutmeg, mace, white pepper, and cocaine.</td></tr><tr><td><a href="../episodes/2026-06-01" class="internal alias" data-slug="episodes/2026-06-01">2026-06-01</a></td><td>1:26:34</td><td>Door Opening &amp; Disco Dance Tutorial: Jeb teaches proper door-opening techniques and basic disco dancing, interspersed with his father’s spectral commentary.</td></tr><tr><td><a href="../episodes/2026-06-15" class="internal alias" data-slug="episodes/2026-06-15">2026-06-15</a></td><td>1:35:29</td><td>Jeb’s Kool-Aid Pineapple Tutorial: Jeb Nogget and his deceased father demonstrate a Kool-Aid pineapple recipe and oral aerobics.</td></tr><tr><td><a href="../episodes/2026-07-17" class="internal alias" data-slug="episodes/2026-07-17">2026-07-17</a></td><td>1:25:10</td><td>Jeb &amp; Dad Learn: Vocal Aerobics, Advanced Finger Snaps, and Seven Massage: Jeb and Jeb’s Dad warm up using a Found Footage Fest Vocal Fitness Center aerobics tape. They practice advanced finger snapping, then a self-massage routine covering the middle finger (sex organ), earring-acupuncture history, eskimo nose-rubbing, belly button, and the penis/uterus meridian. Jeb zones out to cosmic music mid-routine.</td></tr><tr><td><a href=".././episodes/2026-08-14" class="internal alias" data-slug="episodes/2026-08-14">2026-08-14</a></td><td>1:22:57</td><td>Debut broadcast. Jeb introduces his dead father trapped in a board. They bicker over childhood neglect, coasting on generational wealth, and Jet’s smart app millions before reviewing wood splitting, college self-defense, and dirty dancing tutorials.</td></tr><tr><td><a href="../episodes/2026-10-09" class="internal alias" data-slug="episodes/2026-10-09">2026-10-09</a></td><td>1:03:02</td><td>Abs Tutorial, Being Normal, Breathing Exercises: Jeb demonstrates lower-ab flexing technique, attempts ‘how to be normal’ steps, and tries guided breathing faces with ghost dad commentary.</td></tr><tr><td><a href="../episodes/2026-10-26" class="internal alias" data-slug="episodes/2026-10-26">2026-10-26</a></td><td>1:37:32</td><td>Patent Pat Pup, Basic Witchcraft, Chinese Profanity Trap: Jeb learns ‘patent more pup’ patting ritual, watches basic witchcraft video (skyclad option), attempts Chinese pronunciation but hits muted dad and a bilingual profanity trap; dad in wood board insists wooden women impossible.</td></tr><tr><td><a href="../episodes/2026-11-02" class="internal alias" data-slug="episodes/2026-11-02">2026-11-02</a></td><td>1:47:00</td><td>Basement Karate &amp; Scare Pranks: Jeb Nogget tries on glasses, presents karate tutorial (nunchucks, one-inch punch) and Zappos office scare compilation; Jeb’s Dad (trapped in wood) interjects, forbids jazz, reveals Crum-Hype Train hell liaison.</td></tr><tr><td><a href="../episodes/2026-11-04" class="internal alias" data-slug="episodes/2026-11-04">2026-11-04</a></td><td>1:24:18</td><td>How To Freestyle &amp; Crip Walk: Jeb Nogget hosts a sickly freestyle tutorial using the ‘ripple technique,’ attempts a sausage-themed freestyle, then watches a Crip Walk instructional video and plays the name-backwards game with chat.</td></tr><tr><td><a href="../episodes/2026-11-19" class="internal alias" data-slug="episodes/2026-11-19">2026-11-19</a></td><td>1:33:00</td><td>How To: Wood Shop, Garbage-Can Turkey, and Holy Water: Jeb Nogget presents instructional clips and domestic woodworking lore with his father in the wood.</td></tr><tr><td><a href="../episodes/2026-12-04" class="internal alias" data-slug="episodes/2026-12-04">2026-12-04</a></td><td>1:24:07</td><td>How To Cry on Command: Jeb Nogget and Jeb’s Dad open on well-water cleaning and Jeb’s on-desk adult-Arthur erotic fiction, run a cry-on-cue tutorial that leaves Jeb dry-eyed but improved, then Professor Puppet After Dark’s sex tips provoke Jeb’s Dad into interrogating him about his penis and piss before Jeb takes a private moment addressed to ‘Jensen.’</td></tr></tbody></table></div>
+<p>See also: <a href=".././characters/jeb" class="internal alias" data-slug="characters/jeb">Jeb Nogget</a>, <a href=".././segments/" class="internal alias" data-slug="segments/index">Broadcast Segments</a>, <a href=".././characters/" class="internal alias" data-slug="characters/index">On-Air Talent</a>.</p></article><hr/><div class="page-footer"><div class="consent-banner " role="dialog" aria-label="Cookie consent" hidden><p>BIN Lore would like to use Google Analytics cookies to count visits. You can change your mind any time on the <a href="../privacy">privacy page</a>.</p><div class="consent-actions"><button type="button" class="consent-decline" data-consent="denied">Decline</button><button type="button" class="consent-accept" data-consent="granted">Accept</button></div></div><div class="buymeacoffee-widget "><script data-name="BMC-Widget" data-cfasync="false" src="https://cdnjs.buymeacoffee.com/1.0.0/widget.prod.min.js" data-id="teflonted" data-description="Support me on Buy me a coffee!" data-message="Support the BIN Lore project!" data-color="#dc2626" data-position="Right" data-x_margin="18" data-y_margin="18"></script></div></div></div><div class="right sidebar"><div class="graph"><h3>Graph View</h3><div class="graph-outer"><div class="graph-container" data-cfg="{&quot;drag&quot;:true,&quot;zoom&quot;:true,&quot;depth&quot;:1,&quot;scale&quot;:1.1,&quot;repelForce&quot;:0.5,&quot;centerForce&quot;:0.3,&quot;linkDistance&quot;:30,&quot;fontSize&quot;:0.6,&quot;opacityScale&quot;:1,&quot;showTags&quot;:true,&quot;removeTags&quot;:[],&quot;focusOnHover&quot;:false,&quot;enableRadial&quot;:false}"></div><button class="global-graph-icon" aria-label="Global Graph"><svg version="1.1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" x="0px" y="0px" viewBox="0 0 55 55" fill="currentColor" xml:space="preserve"><path d="M49,0c-3.309,0-6,2.691-6,6c0,1.035,0.263,2.009,0.726,2.86l-9.829,9.829C32.542,17.634,30.846,17,29,17
+                s-3.542,0.634-4.898,1.688l-7.669-7.669C16.785,10.424,17,9.74,17,9c0-2.206-1.794-4-4-4S9,6.794,9,9s1.794,4,4,4
+                c0.74,0,1.424-0.215,2.019-0.567l7.669,7.669C21.634,21.458,21,23.154,21,25s0.634,3.542,1.688,4.897L10.024,42.562
+                C8.958,41.595,7.549,41,6,41c-3.309,0-6,2.691-6,6s2.691,6,6,6s6-2.691,6-6c0-1.035-0.263-2.009-0.726-2.86l12.829-12.829
+                c1.106,0.86,2.44,1.436,3.898,1.619v10.16c-2.833,0.478-5,2.942-5,5.91c0,3.309,2.691,6,6,6s6-2.691,6-6c0-2.967-2.167-5.431-5-5.91
+                v-10.16c1.458-0.183,2.792-0.759,3.898-1.619l7.669,7.669C41.215,39.576,41,40.26,41,41c0,2.206,1.794,4,4,4s4-1.794,4-4
+                s-1.794-4-4-4c-0.74,0-1.424,0.215-2.019,0.567l-7.669-7.669C36.366,28.542,37,26.846,37,25s-0.634-3.542-1.688-4.897l9.665-9.665
+                C46.042,11.405,47.451,12,49,12c3.309,0,6-2.691,6-6S52.309,0,49,0z M11,9c0-1.103,0.897-2,2-2s2,0.897,2,2s-0.897,2-2,2
+                S11,10.103,11,9z M6,51c-2.206,0-4-1.794-4-4s1.794-4,4-4s4,1.794,4,4S8.206,51,6,51z M33,49c0,2.206-1.794,4-4,4s-4-1.794-4-4
+                s1.794-4,4-4S33,46.794,33,49z M29,31c-3.309,0-6-2.691-6-6s2.691-6,6-6s6,2.691,6,6S32.309,31,29,31z M47,41c0,1.103-0.897,2-2,2
+                s-2-0.897-2-2s0.897-2,2-2S47,39.897,47,41z M49,10c-2.206,0-4-1.794-4-4s1.794-4,4-4s4,1.794,4,4S51.206,10,49,10z"></path></svg></button></div><div class="global-graph-outer"><div class="global-graph-container" data-cfg="{&quot;drag&quot;:true,&quot;zoom&quot;:true,&quot;depth&quot;:-1,&quot;scale&quot;:0.9,&quot;repelForce&quot;:0.5,&quot;centerForce&quot;:0.2,&quot;linkDistance&quot;:30,&quot;fontSize&quot;:0.6,&quot;opacityScale&quot;:1,&quot;showTags&quot;:true,&quot;removeTags&quot;:[],&quot;focusOnHover&quot;:true,&quot;enableRadial&quot;:true}"></div></div></div><div class="toc desktop-only"><button type="button" class="toc-header" aria-controls="toc-440" aria-expanded="true"><h3>Table of Contents</h3><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="fold"><polyline points="6 9 12 15 18 9"></polyline></svg></button><ul id="list-5" class="toc-content overflow"><li class="depth-0"><a href="#how-to-with-jeb" data-for="how-to-with-jeb">How To with Jeb</a></li><li class="depth-1"><a href="#format--overview" data-for="format--overview">Format &amp; Overview</a></li><li class="depth-1"><a href="#the-cohost--family-lore" data-for="the-cohost--family-lore">The Cohost &amp; Family Lore</a></li><li class="depth-1"><a href="#curriculum--topics" data-for="curriculum--topics">Curriculum &amp; Topics</a></li><li class="depth-1"><a href="#known-occurrences" data-for="known-occurrences">Known Occurrences</a></li><li class="overflow-end"></li></ul></div><div class="backlinks"><h3>Backlinks</h3><ul id="list-6" class="overflow"><li><a href="../characters/jeb" class="internal">Jeb Nogget</a></li><li><a href="../characters/jebs-dad" class="internal">Jeb's Dad</a></li><li><a href="../episodes/2024-01-13" class="internal">Para-Sale, AI So Special, Trump Paying Lib Service - NEWS!? (2024-01-13)</a></li><li><a href="../episodes/2024-05-23" class="internal">Quick How To Stream Before Patreon (2024-05-23)</a></li><li><a href="../episodes/2024-05-30" class="internal">All Extra Thumbs, Google Leaks, Used Water Bottle Give Away, things that could be NEWS (2024-05-30)</a></li><li><a href="../episodes/2024-05-31" class="internal">Felon Gives Rally, WWE Investigated, Ghost Poops Explained - all equally valid NEWS (2024-05-31)</a></li><li><a href="../episodes/2024-06-13" class="internal">Cooking with Jeb and NEWS? (2024-06-13)</a></li><li><a href="../episodes/2024-06-18" class="internal">Nohm Lives? Armie Hammers Back? Space Catapluts? All things that COULD be NEWS (2024-06-18)</a></li><li><a href="../episodes/2024-06-26" class="internal">Reploid Improvements, Tesla Recall, Kingpin Depenised, maybe its NEWS? (2024-06-26)</a></li><li><a href="../episodes/2024-07-09" class="internal">Biden Time, AI Bullet Vending Machines, Gay Furry Hackers, all words equaling NEWS (2024-07-09)</a></li><li><a href="../episodes/2024-07-17" class="internal">Quick Stream Before Patreon (2024-07-17)</a></li><li><a href="../episodes/2024-07-19" class="internal">RNC You Next Time, Unalive Machines, Air Butter, what is a NEWS? (2024-07-19)</a></li><li><a href="../episodes/2024-07-20" class="internal">Deb-8 - Eight Hours of DEBATE (2024-07-20)</a></li><li><a href="../episodes/2024-07-22" class="internal">Unburdened  by what has Biden and other things that are NEWS (2024-07-22)</a></li><li><a href="../episodes/2024-07-30" class="internal">Olympic Check In, JD Vamping, and Skibidi Copyrights or SOMETHING that's NEWS (2024-07-30)</a></li><li><a href="../episodes/2024-08-07-w0-O6PkI7ZA" class="internal">Walzing In, Trumping Streams, Xing Out of SF, NEWS WORDS (2024-08-07)</a></li><li><a href="../episodes/2024-08-08" class="internal">VP On Me, Worst Face Mask Yet, Pets Grieve? It's NEW(s)! (2024-08-08)</a></li><li><a href="../episodes/2024-08-13" class="internal">Musking All Over the Place, Chatbots Come Clean, Summer... Things, what is News? (2024-08-13)</a></li><li><a href="../episodes/2024-08-14" class="internal">Rowling Down Hill, AI Demo Failures, Crap Hacks, 2/3 Could be NEWS! (2024-08-14)</a></li><li><a href="../episodes/2024-08-22" class="internal">DNC No Evil, Mascot Dancing Gone Wrong, UFO &quot;Trap&quot; Program, all of it could be NEWS (2024-08-22)</a></li><li><a href="../episodes/2024-09-13" class="internal">AI Box People, Nobel Butt Winners, Trump Continues to Say Words, NEWS they say (2024-09-13)</a></li><li><a href="../episodes/2024-09-18" class="internal">Exploding Pagers, Rate Cuts, Abercrombie and Sex Crimes, is it NEWS? (2024-09-18)</a></li><li><a href="../episodes/2024-09-19" class="internal">Diddy, Drones, and Dicks - the usual NEWS (2024-09-19)</a></li><li><a href="../episodes/2024-09-20" class="internal">Diddy, Drones, and Dicks - the usual NEWS (2024-09-20)</a></li><li><a href="../episodes/2024-09-25-tt3qCDlQkDs" class="internal">Escalations, Nail Conspiracies, New Nazcas, who what where NEWS (2024-09-25)</a></li><li><a href="../episodes/2024-09-25" class="internal">Bridgerton Balls, The Celeb Opinions We Care About, Oldest Cheeses, Newest NEWSES (2024-09-25)</a></li><li><a href="../episodes/2024-10-02" class="internal">VP Talkathon Recap, Will Smith Farts, Mystery Burger Kings, could be NEWS (2024-10-02)</a></li><li><a href="../episodes/2024-10-08" class="internal">Truth Social Scams, Super Perverts, Snakes Trends, it's curse NEWS (2024-10-08)</a></li><li><a href="../episodes/2024-10-30-iCCqpvNIlFY" class="internal">Tuesday Newsday Catch Up (2024-10-30)</a></li><li><a href="../episodes/2024-11-06-WxVZ5zuziq8" class="internal">Binlection Night (2024-11-06)</a></li><li><a href="../episodes/2024-11-26" class="internal">Post-China, Pre-Move News Grooves (2024-11-26)</a></li><li><a href="../episodes/2024-12-23" class="internal">Grunchmas 2024 (2024-12-23)</a></li><li><a href="../episodes/2025-01-06" class="internal">New Year, New News (2025-01-06)</a></li><li><a href="../episodes/2025-01-08" class="internal">The Hottest News Straight From LA (2025-01-08)</a></li><li><a href="../episodes/2025-01-14" class="internal">Hegseth Opening Remarks and Other News About Creeps (2025-01-14)</a></li><li><a href="../episodes/2025-01-17" class="internal">Tik, Tik, Ban, Ceasfeire Still Hopefully Now, and a Man with No Hole (2025-01-17)</a></li><li><a href="../episodes/2025-01-22" class="internal">News by Executive Order (2025-01-22)</a></li><li><a href="../episodes/2025-01-27" class="internal">Deepseeking a friend, Cabinet Confirmation Bias, Future Dicks, wat is a news? (2025-01-27)</a></li><li><a href="../episodes/2025-01-31" class="internal">Air Disasters Now &quot;Woke,&quot; Health Now Bad, And Robots Now Running Marathons, it's news so it's BAD (2025-01-31)</a></li><li><a href="../episodes/2025-02-03" class="internal">Tariff Delays, Nudity Now, Deep Researching the NEWS (2025-02-03)</a></li><li><a href="../episodes/2025-02-06" class="internal">Trump Atrocities, AI Trash, and more things that are Bnd so they're NEWS (2025-02-06)</a></li><li><a href="../episodes/2025-02-08" class="internal">Government Block Off, Elon Harem, and Other Wank Motion NEWS (2025-02-08)</a></li><li><a href="../episodes/2025-02-12" class="internal">Small Government Run by Large Babies, T-Shirt Site Down, and Pizza Perfume, it could be NEWS (2025-02-12)</a></li><li><a href="../episodes/2025-02-25" class="internal">Mass BIN Staff Layoffs, Any News Happen While I Was Sick? (2025-02-25)</a></li><li><a href="../episodes/2025-03-04" class="internal">Oscars, Trump Backlash, and Streamer Problems, it's supposedly NEWS (2025-03-04)</a></li><li><a href="../episodes/2025-03-07" class="internal">Government Backed Crypto and AI Slop, Solid Light, Hackman Details, it's NEWS(lop) (2025-03-07)</a></li><li><a href="../episodes/2025-03-17" class="internal">Rights? Where We're Going We Don't Need Rights. It's Back to the NEWS (2025-03-17)</a></li><li><a href="../episodes/2025-03-19" class="internal">Unceased Fire, JFKs New Hit Recods, And Various Other NEWS Disasters (2025-03-19)</a></li><li><a href="../episodes/2025-03-31" class="internal">The News Icestravaganza! (2025-03-31)</a></li><li><a href="../episodes/2025-04-10" class="internal">Normal News for the Normal World (2025-04-10)</a></li><li><a href="../episodes/2025-04-11" class="internal">Deportation Nation, Herpes Gum, and Returning Dogs, it's (N)EWS (2025-04-11)</a></li><li><a href="../episodes/2025-04-14" class="internal">Toilet News, from Deportations to Eggs (2025-04-14)</a></li><li><a href="../episodes/2025-04-25" class="internal">Judge Judgement, Cowering to Foreign Powers, Sperm Race Previews, things that some call NEWS (2025-04-25)</a></li><li><a href="../episodes/2025-05-01" class="internal">Taking Minerals, Shrinking GPDs, plus Literal Fart Walks, could it be NEWS? (2025-05-01)</a></li><li><a href="../episodes/2025-05-13" class="internal">Tariff Wah? Diddy Trials and Other Sewage Water, it's NEWS (2025-05-13)</a></li><li><a href="../episodes/2025-06-09" class="internal">Protests, Float Interceptions, Warner Undiscovers, it's NEWS they say (2025-06-09)</a></li><li><a href="../episodes/2025-06-19" class="internal">Quick Pre-Patron, Post Crumsplosion Stream (2025-06-19)</a></li><li><a href="../episodes/2025-07-01" class="internal">Big Beautiful Monday News (2025-07-01)</a></li><li><a href="../episodes/2025-07-10" class="internal">Back From the Wet Hot American Party, Time to NEWS (2025-07-10)</a></li><li><a href="../episodes/2025-07-24" class="internal">Pedophiles, Starvation, and Hunter Biden, Possibly Not in That Order, it's Unfortunately News (2025-07-24)</a></li><li><a href="../episodes/2025-07-30" class="internal">Stealing Employees and Other Excuses for Atrocities, it's NEWS (2025-07-30)</a></li><li><a href="../episodes/2025-08-11" class="internal">Streamer Returns to Declare Unilateral Control Over News Station (2025-08-11)</a></li><li><a href="../episodes/2025-08-21" class="internal">What Happened Wednesday? aka NEWS (2025-08-21)</a></li><li><a href="../episodes/2025-08-23" class="internal">Newsical Fridays (2025-08-23)</a></li><li><a href="../episodes/2025-09-02" class="internal">Return the Newsosphere (2025-09-02)</a></li><li><a href="../episodes/2025-09-03" class="internal">Extra Evil Ads, Immortal World Leaders, and other VERY COOL NEWS (2025-09-03)</a></li><li><a href="../episodes/2025-09-11" class="internal">Banning Boycotts, Shooter Searches, and Pantie Scrunchies, it's 9/11 NEWS (2025-09-11)</a></li><li><a href="../episodes/2025-09-15" class="internal">Kashing Up on the Monday News (2025-09-15)</a></li><li><a href="../episodes/2025-10-04" class="internal">Illegal Raids and Beyblade Days (2025-10-04)</a></li><li><a href="../episodes/2025-10-06" class="internal">Peace Deals? Maybe. Alien DNA? FOR SURE - it's NEWS (2025-10-06)</a></li><li><a href="../episodes/2025-10-10" class="internal">Nobel Piece o Prize, Mass Firings, and Other NEWS to Grind Your Teeth (2025-10-10)</a></li><li><a href="../episodes/2025-10-27" class="internal">Huge Deals? Sounds like Huge NEWS (2025-10-27)</a></li><li><a href="../episodes/2025-11-03" class="internal">Mayor Elections, Billboard Selections, and Scott Adams Interventions, it's supposedly NEWS (2025-11-03)</a></li><li><a href="../episodes/2025-11-15" class="internal">Friday News Slop (2025-11-15)</a></li><li><a href="../episodes/2025-11-25" class="internal">Monday News Blast (2025-11-25)</a></li><li><a href="../episodes/2025-12-04" class="internal">Back in the News (2025-12-04)</a></li><li><a href="../episodes/2025-12-06" class="internal">Friday News Dump (2025-12-06)</a></li><li><a href="../episodes/2025-12-13" class="internal">Friday Newsend (2025-12-13)</a></li><li><a href="../episodes/2025-12-19" class="internal">Grunchmas 2025 (2025-12-19)</a></li><li><a href="../episodes/2026-01-06" class="internal">Happy News Year Redux (2026-01-06)</a></li><li><a href="../episodes/2026-01-24" class="internal">TGIF (This Guy is FingNews) (2026-01-24)</a></li><li><a href="../episodes/2026-01-27" class="internal">Case of the Mondays (2026-01-27)</a></li><li><a href="../episodes/2026-02-06" class="internal">New Hair, New News (2026-02-06)</a></li><li><a href="../episodes/2026-02-10" class="internal">The All American News Time Show (2026-02-10)</a></li><li><a href="../episodes/2026-02-12" class="internal">Humpday Hump News (2026-02-12)</a></li><li><a href="../episodes/2026-03-03" class="internal">Woops, All War (2026-03-03)</a></li><li><a href="../episodes/2026-03-24" class="internal">Breaking the 48 Hour News Deadline (2026-03-24)</a></li><li><a href="../episodes/2026-04-15" class="internal">Midweek Middling News (2026-04-15)</a></li><li><a href="../episodes/2026-04-21" class="internal">News Minus 30 Scrum Minutes (2026-04-21)</a></li><li><a href="../episodes/2026-04-22" class="internal">Indefinitely Firing Wednesday News (2026-04-22)</a></li><li><a href="../episodes/2026-04-27" class="internal">Monday Newsway (2026-04-27)</a></li><li><a href="../episodes/2026-05-04" class="internal">Another Week, Another NEWS (2026-05-04)</a></li><li><a href="../episodes/2026-05-14" class="internal">China News Maxing (2026-05-14)</a></li><li><a href="../episodes/2026-05-18" class="internal">Another Monday, Another NEWS (2026-05-18)</a></li><li><a href="../episodes/2026-06-01" class="internal">Monday News Weaponization Inquiry (2026-06-01)</a></li><li><a href="../episodes/2026-06-15" class="internal">40 Years of Mondays (2026-06-15)</a></li><li><a href="../episodes/2026-07-17" class="internal">Friday News Flops (2026-07-17)</a></li><li><a href="../episodes/2026-10-09" class="internal">Too Many Segments (2026-10-09)</a></li><li><a href="../episodes/2026-10-26" class="internal">Another Week, Another NEWS (2026-10-26)</a></li><li><a href="../episodes/2026-11-02" class="internal">All Nuts November Electotainment (2026-11-02)</a></li><li><a href="../episodes/2026-11-04" class="internal">Post Wave Clarity (2026-11-04)</a></li><li><a href="../episodes/2026-11-19" class="internal">Freak Week Grand Theft IPO (2026-11-19)</a></li><li><a href="../episodes/2026-12-04" class="internal">Probing the News and/or FREAKS</a></li><li><a href="../fans/card-king" class="internal">Card King</a></li><li><a href="../fans/live-in-sleazy" class="internal">Live 'n Sleazy</a></li><li><a href="../fans/matt-liddell" class="internal">Matt Liddell</a></li><li><a href="../fans/melody-von-torture" class="internal">Melody Von Torture</a></li><li><a href="../segments/" class="internal">Broadcast Segments</a></li><li class="overflow-end"></li></ul></div></div><footer class><p>© 2026</p><ul class="footer-links"><li><a href="https://www.twitch.tv/caseblackwell" class="footer-link-twitch" target="_blank" rel="noopener noreferrer"><svg class="footer-icon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M11.571 4.714h1.715v5.143H11.57zm4.715 0H18v5.143h-1.714zM6 0L1.714 4.286v15.428h5.143V24l4.286-4.286h3.428L22.286 12V0zm14.571 11.143l-3.428 3.428h-3.429l-3 3v-3H6.857V1.714h13.714Z"></path></svg><span>Barely Informed News</span></a></li><li><a href="https://www.youtube.com/@CaseBlackwellStreams" class="footer-link-youtube" target="_blank" rel="noopener noreferrer"><svg class="footer-icon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M23.498 6.186a3.016 3.016 0 0 0-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 0 0 .502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 0 0 2.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 0 0 2.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z"></path></svg><span>YouTube Archive</span></a></li><li><a href="https://www.youtube.com/channel/UCuiEeDV0bv5WS4FlpIdD_5Q/shorts" class="footer-link-youtube" target="_blank" rel="noopener noreferrer"><svg class="footer-icon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M23.498 6.186a3.016 3.016 0 0 0-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 0 0 .502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 0 0 2.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 0 0 2.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z"></path></svg><span>BIN Lore Shorts</span></a></li><li><a href="https://www.tiktok.com/@binlore.wiki" class="footer-link-tiktok" target="_blank" rel="noopener noreferrer"><svg class="footer-icon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12.525.02c1.31-.02 2.61-.01 3.91-.02.08 1.53.63 3.09 1.75 4.17 1.12 1.11 2.7 1.62 4.24 1.79v4.03c-1.44-.05-2.89-.35-4.2-.97-.57-.26-1.1-.59-1.62-.93-.01 2.92.01 5.84-.02 8.75-.08 1.4-.54 2.79-1.35 3.94-1.31 1.92-3.58 3.17-5.91 3.21-1.43.08-2.86-.31-4.08-1.03-2.02-1.19-3.44-3.37-3.65-5.71-.02-.5-.03-1-.01-1.49.18-1.9 1.12-3.72 2.58-4.96 1.66-1.44 3.98-2.13 6.15-1.72.02 1.48-.04 2.96-.04 4.44-.99-.32-2.15-.23-3.02.37-.63.41-1.11 1.04-1.36 1.75-.21.51-.15 1.07-.14 1.61.24 1.64 1.82 3.02 3.5 2.87 1.12-.01 2.19-.66 2.77-1.61.19-.33.4-.67.41-1.06.1-1.79.06-3.57.07-5.36.01-4.03-.01-8.05.02-12.07z"></path></svg><span>BIN Lore Clips</span></a></li><li><a href="../disclaimer"><svg class="footer-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m16 16 3-8 3 8c-.87.65-1.92 1-3 1s-2.13-.35-3-1Z"></path><path d="m2 16 3-8 3 8c-.87.65-1.92 1-3 1s-2.13-.35-3-1Z"></path><path d="M7 21h10"></path><path d="M12 3v18"></path><path d="M3 7h2c2 0 5-1 7-2 2 1 5 2 7 2h2"></path></svg><span>Legal Disclaimer</span></a></li><li><a href="../privacy"><span>Privacy</span></a></li></ul><div class="bmac-footer-pill"><a href="https://buymeacoffee.com/teflonted" target="_blank" rel="noopener noreferrer" aria-label="Support the BIN Lore project on Buy Me a Coffee"><span class="bmac-coffee-emoji">☕</span><span>Support BIN Lore development on Buy Me a Coffee</span></a></div><p class="footer-disclaimer"><strong>Disclaimer:</strong> Unofficial, non-commercial fan documentation. Not affiliated with, endorsed by, or sponsored by Case Blackwell, Barely Informed News, or Twitch. Names, trademarks, and media belong to their owners and appear here under fair use (17 U.S.C. § 107). <a href="../disclaimer">Read full disclaimer</a>.</p></footer></div></div></body><script type="application/javascript" data-persist="true">function n(){let t=this.parentElement;t.classList.toggle("is-collapsed");let e=t.getElementsByClassName("callout-content")[0];if(!e)return;let l=t.classList.contains("is-collapsed");e.style.gridTemplateRows=l?"0fr":"1fr"}function c(){let t=document.getElementsByClassName("callout is-collapsible");for(let e of t){let l=e.getElementsByClassName("callout-title")[0],s=e.getElementsByClassName("callout-content")[0];if(!l||!s)continue;l.addEventListener("click",n),window.addCleanup(()=>l.removeEventListener("click",n));let o=e.classList.contains("is-collapsed");s.style.gridTemplateRows=o?"0fr":"1fr"}}document.addEventListener("nav",c);
+</script><script type="module" data-persist="true">function E(a,e){if(!a)return;function t(o){o.target===this&&(o.preventDefault(),o.stopPropagation(),e())}function n(o){o.key.startsWith("Esc")&&(o.preventDefault(),e())}a?.addEventListener("click",t),window.addCleanup(()=>a?.removeEventListener("click",t)),document.addEventListener("keydown",n),window.addCleanup(()=>document.removeEventListener("keydown",n))}function f(a){for(;a.firstChild;)a.removeChild(a.firstChild)}var m=class{constructor(e,t){this.container=e;this.content=t;this.setupEventListeners(),this.setupNavigationControls(),this.resetTransform()}container;content;isDragging=!1;startPan={x:0,y:0};currentPan={x:0,y:0};scale=1;MIN_SCALE=.5;MAX_SCALE=3;cleanups=[];setupEventListeners(){let e=this.onMouseDown.bind(this),t=this.onMouseMove.bind(this),n=this.onMouseUp.bind(this),o=this.onTouchStart.bind(this),r=this.onTouchMove.bind(this),i=this.onTouchEnd.bind(this),s=this.resetTransform.bind(this);this.container.addEventListener("mousedown",e),document.addEventListener("mousemove",t),document.addEventListener("mouseup",n),this.container.addEventListener("touchstart",o,{passive:!1}),document.addEventListener("touchmove",r,{passive:!1}),document.addEventListener("touchend",i),window.addEventListener("resize",s),this.cleanups.push(()=>this.container.removeEventListener("mousedown",e),()=>document.removeEventListener("mousemove",t),()=>document.removeEventListener("mouseup",n),()=>this.container.removeEventListener("touchstart",o),()=>document.removeEventListener("touchmove",r),()=>document.removeEventListener("touchend",i),()=>window.removeEventListener("resize",s))}cleanup(){for(let e of this.cleanups)e()}setupNavigationControls(){let e=document.createElement("div");e.className="mermaid-controls";let t=this.createButton("+",()=>this.zoom(.1)),n=this.createButton("-",()=>this.zoom(-.1)),o=this.createButton("Reset",()=>this.resetTransform());e.appendChild(n),e.appendChild(o),e.appendChild(t),this.container.appendChild(e)}createButton(e,t){let n=document.createElement("button");return n.textContent=e,n.className="mermaid-control-button",n.addEventListener("click",t),window.addCleanup(()=>n.removeEventListener("click",t)),n}onMouseDown(e){e.button===0&&(this.isDragging=!0,this.startPan={x:e.clientX-this.currentPan.x,y:e.clientY-this.currentPan.y},this.container.style.cursor="grabbing")}onMouseMove(e){this.isDragging&&(e.preventDefault(),this.currentPan={x:e.clientX-this.startPan.x,y:e.clientY-this.startPan.y},this.updateTransform())}onMouseUp(){this.isDragging=!1,this.container.style.cursor="grab"}onTouchStart(e){if(e.touches.length!==1)return;this.isDragging=!0;let t=e.touches[0];this.startPan={x:t.clientX-this.currentPan.x,y:t.clientY-this.currentPan.y}}onTouchMove(e){if(!this.isDragging||e.touches.length!==1)return;e.preventDefault();let t=e.touches[0];this.currentPan={x:t.clientX-this.startPan.x,y:t.clientY-this.startPan.y},this.updateTransform()}onTouchEnd(){this.isDragging=!1}zoom(e){let t=Math.min(Math.max(this.scale+e,this.MIN_SCALE),this.MAX_SCALE),n=this.content.getBoundingClientRect(),o=n.width/2,r=n.height/2,i=t-this.scale;this.currentPan.x-=o*i,this.currentPan.y-=r*i,this.scale=t,this.updateTransform()}updateTransform(){this.content.style.transform=`translate(${this.currentPan.x}px, ${this.currentPan.y}px) scale(${this.scale})`}resetTransform(){let t=this.content.querySelector("svg").getBoundingClientRect(),n=t.width/this.scale,o=t.height/this.scale;this.scale=1,this.currentPan={x:(this.container.clientWidth-n)/2,y:(this.container.clientHeight-o)/2},this.updateTransform()}},T=["--secondary","--tertiary","--gray","--light","--lightgray","--highlight","--dark","--darkgray","--codeFont"],y;document.addEventListener("nav",async()=>{let e=document.querySelector(".center").querySelectorAll("code.mermaid");if(e.length===0)return;y||=await import("https://cdnjs.cloudflare.com/ajax/libs/mermaid/11.4.0/mermaid.esm.min.mjs");let t=y.default,n=new WeakMap;for(let r of e)n.set(r,r.innerText);async function o(){for(let s of e){s.removeAttribute("data-processed");let c=n.get(s);c&&(s.innerHTML=c)}let r=T.reduce((s,c)=>(s[c]=window.getComputedStyle(document.documentElement).getPropertyValue(c),s),{}),i=document.documentElement.getAttribute("saved-theme")==="dark";t.initialize({startOnLoad:!1,securityLevel:"loose",theme:i?"dark":"base",themeVariables:{fontFamily:r["--codeFont"],primaryColor:r["--light"],primaryTextColor:r["--darkgray"],primaryBorderColor:r["--tertiary"],lineColor:r["--darkgray"],secondaryColor:r["--secondary"],tertiaryColor:r["--tertiary"],clusterBkg:r["--light"],edgeLabelBackground:r["--highlight"]}}),await t.run({nodes:e})}await o(),document.addEventListener("themechange",o),window.addCleanup(()=>document.removeEventListener("themechange",o));for(let r=0;r<e.length;r++){let v=function(){let g=l.querySelector("#mermaid-space"),h=l.querySelector(".mermaid-content");if(!h)return;f(h);let w=i.querySelector("svg").cloneNode(!0);h.appendChild(w),l.classList.add("active"),g.style.cursor="grab",u=new m(g,h)},M=function(){l.classList.remove("active"),u?.cleanup(),u=null},i=e[r],s=i.parentElement,c=s.querySelector(".clipboard-button"),d=s.querySelector(".expand-button"),p=window.getComputedStyle(c),L=c.offsetWidth+parseFloat(p.marginLeft||"0")+parseFloat(p.marginRight||"0");d.style.right=`calc(${L}px + 0.3rem)`,s.prepend(d);let l=s.querySelector("#mermaid-container");if(!l)return;let u=null;d.addEventListener("click",v),E(l,M),window.addCleanup(()=>{u?.cleanup(),d.removeEventListener("click",v)})}});
+</script><script src="../postscript.js" type="module" data-persist="true"></script></html>
